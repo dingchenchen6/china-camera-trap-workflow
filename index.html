@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>中国红外相机兽类群落研究工作流</title>
+<title>中国红外相机兽类与鸟类群落研究工作流</title>
 <meta name="description" content="基于 931 篇中国红外相机文献的综合研究工作流：调查覆盖、物种检出率、采样完整度、群落完整性、相对丰度结构、驱动因素与保护成效评估。">
-<meta property="og:title" content="中国红外相机兽类群落研究工作流">
+<meta property="og:title" content="中国红外相机兽类与鸟类群落研究工作流">
 <meta property="og:description" content="基于 931 篇中国红外相机文献的综合研究工作流：调查覆盖、物种检出率、采样完整度、群落完整性、相对丰度结构、驱动因素与保护成效评估。">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -123,10 +123,12 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
     <li><a href="#gaps">2 研究空缺</a></li>
     <li><a href="#questions">3 科学问题</a></li>
     <li><a href="#framework">4 研究框架</a></li>
+    <li><a href="#methods">5 方法与步骤</a></li>
   </ol>
   <p>分析与结果</p>
   <ol>
     <li><a href="#p1">Ⅰ 数据基础</a></li>
+    <li><a href="#p1b">Ⅰ+ 原文复核 v1.8</a></li>
     <li><a href="#p2">Ⅱ 调查覆盖</a></li>
     <li><a href="#p3">Ⅲ 物种检出率</a></li>
     <li><a href="#p4">Ⅳ 采样完整度</a></li>
@@ -149,25 +151,25 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
 
 <main>
 <section id="top">
-  <p class="eyebrow">Research workflow · v2.0 · 2026-10-19</p>
+  <p class="eyebrow">Research workflow · v3.2 · 2026-11-28</p>
   <div class="hero">
     <div>
-      <h1>中国红外相机兽类群落研究工作流</h1>
-      <p class="en">Detection, completeness, community structure and protection effectiveness of ground-dwelling mammals from China's camera-trap literature</p>
+      <h1>中国红外相机兽类与鸟类群落研究工作流</h1>
+      <p class="en">Detection, completeness, community structure and protection effectiveness of ground-dwelling mammals and birds from China's camera-trap literature</p>
       <p class="lede">本研究把中国已发表的红外相机文献整理成一个标准化的证据库，依次回答：调查投到了哪里，物种需要多少努力才能拍到，已有清查拍全了没有，期望的物种还剩多少，群落由谁主导，以及人类压力和保护地如何影响这些结果。</p>
     </div>
     <figure>
-      <img src="figs/map_sites.jpg" alt="158 个物种组成与丰度均完整的群落级站点在中国的分布，按保护状态着色" width="1400" height="1238">
-      <figcaption>相对丰度分析的 158 个群落级站点，按保护状态着色</figcaption>
+      <img src="figs/map_sites.jpg" alt="185 个物种组成与丰度均完整的群落级站点在中国的分布，按保护状态着色" width="1400" height="1268">
+      <figcaption>相对丰度分析的 185 个群落级站点（v1.8 原文复核数据），按保护状态着色</figcaption>
     </figure>
   </div>
-  <p class="thesis">核心结论：中国相机调查对已拍到的物种基本拍全了，缺口主要来自期望物种本身的缺失，而缺失集中在食肉动物和大型、受威胁物种。保护状态本身没有改变这一格局；人类足迹在保护地内外同样筛掉大型物种。</p>
+  <p class="thesis">核心结论：中国相机调查对已拍到的物种基本拍全了，缺口主要来自期望物种本身的缺失，而缺失集中在食肉动物和大型、受威胁物种。保护状态本身没有改变这一格局；人类足迹在保护地内外同样筛掉大型兽类；鸟类中足迹只压低大型鸟的份额，保护效应同样不可检出。</p>
   <div class="stats">
     <div class="stat"><b>931</b><span>篇文献（2004–2026）</span></div>
     <div class="stat"><b>993</b><span>种（兽 279 · 鸟 706）</span></div>
     <div class="stat"><b>570</b><span>个可定位站点</span></div>
     <div class="stat"><b>5,717</b><span>站点 × 期望物种组合</span></div>
-    <div class="stat"><b>158</b><span>相对丰度完整的站点</span></div>
+    <div class="stat"><b>185 / 164</b><span>相对丰度完整的兽类 / 鸟类站点</span></div>
   </div>
 </section>
 
@@ -189,6 +191,8 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
       <p>蒋志刚、江建平、王跃招等完成的《中国脊椎动物红色名录》系统评估了中国脊椎动物的受威胁等级 <span class="cite">(蒋志刚等 2016; Jiang 2015)</span>。本研究中的“受威胁”（CR、EN、VU）以中国红色名录为准，国内评估普遍严于全球评估。</p></div>
   </div>
   <p>此外，基于 199 个保护地的多维暗多样性分析也表明，中国保护地网络中的物种丧失是非随机的 <span class="cite">(Zhu et al. 2026，预印本)</span>。这些研究以保护地或站点为单元，回答了“缺了谁”，但大多没有区分一个物种没有被拍到，是因为它真的不在，还是因为调查努力不足以拍到它。</p>
+
+  <p>鸟类是红外相机的“副产品”，却是许多清查中物种数最多的类群。相机对鸟类的检测随体型、地面活动与行为差异很大：中国森林中相机监测鸟类的检测偏倚，已有研究从功能性状与系统发育角度做过分析 <span class="cite">(He et al. 2027)</span>。因此本研究把兽类与鸟类分开分析，并对鸟类结果中的物种间比较保持谨慎。</p>
 
   <h3>1.3 “没拍到”有三种可能</h3>
   <p>暗多样性框架把一个地点“适宜但缺失”的物种作为可度量的量 <span class="cite">(Pärtel et al. 2011)</span>，全球植物研究显示人类足迹显著降低群落完整性 <span class="cite">(Pärtel et al. 2025)</span>。对红外相机而言，一个期望物种没被记录，可能是局地消失，也可能是努力不足，还可能是分布图本身画大了。相机检出率随物种密度、活动和行为差异很大，所需努力可相差几个数量级 <span class="cite">(Kays et al. 2020)</span>；只有单次清查时，区分“占据”与“检出”还需要额外的假设 <span class="cite">(Lele et al. 2012)</span>。不把这三种可能分开，就会把调查不足误读为物种丧失。</p>
@@ -244,7 +248,7 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
       <rect class="n" x="220" y="246" width="190" height="74" rx="8"/><text class="t" x="234" y="276">站点证据库</text><text class="s" x="234" y="300">570 站点 · 25 km 期望池</text>
       <rect class="n" x="450" y="246" width="190" height="74" rx="8"/><text class="t" x="464" y="276">Ⅲ 物种检出率</text><text class="s" x="464" y="300">CD90 · 努力弹性 γ</text>
       <rect class="n" x="450" y="140" width="190" height="74" rx="8"/><text class="t" x="464" y="170">Ⅳ–Ⅴ 完整度</text><text class="s" x="464" y="194">采样完整度 · 群落完整性</text>
-      <rect class="n" x="450" y="40" width="190" height="74" rx="8"/><text class="t" x="464" y="70">Ⅵ 结构与稀有性</text><text class="s" x="464" y="94">158 站点相对丰度</text>
+      <rect class="n" x="450" y="40" width="190" height="74" rx="8"/><text class="t" x="464" y="70">Ⅵ 结构与稀有性</text><text class="s" x="464" y="94">兽 185 · 鸟 164 站点</text>
       <rect class="n" x="690" y="90" width="170" height="74" rx="8"/><text class="t" x="704" y="120">Ⅶ 驱动因素</text><text class="s" x="704" y="144">气候 · 足迹 · 体型</text>
       <rect class="n" x="690" y="196" width="170" height="74" rx="8"/><text class="t" x="704" y="226">Ⅷ 保护成效</text><text class="s" x="704" y="250">内外比较 · 缓冲</text>
       <rect class="na" x="880" y="140" width="90" height="80" rx="10"/><text class="tw" x="894" y="174">Ⅸ 优先</text><text class="sw" x="894" y="198">监测区</text>
@@ -269,6 +273,81 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
   </table></div>
 </section>
 
+<section id="methods">
+  <p class="eyebrow">5 · Methods</p>
+  <h2>方法与分析步骤</h2>
+  <p>本节说明相对丰度部分（Ⅰ+、Ⅵ–Ⅷ）的数据处理与模型；Ⅱ–Ⅴ 的方法见各部分正文。兽类与鸟类用同一套脚本分别运行，只在焦点物种、物种池与少数阈值上不同（表 M1）。</p>
+
+  <h3>5.1 数据来源与核验</h3>
+  <ol class="steps">
+    <li><b>原文复核库 v1.8。</b>以 SQLite 主库只读抽取测量、物种、调查单元、指标定义、文献和地点六张表。只用 A 级最终值（两模型一致、或经原文表格与证据句核实）；统一口径值（每 100 相机工作日）只取 A/B 级可比记录。</li>
+    <li><b>逐条比对。</b>以“文献 × 调查单元 × 物种”为键，与 14 号旧抽取配对，在原文报告尺度上比较。相对差 ≤ 5% 记为一致；10 的整数次幂比值记为缩放；若新值恰为同一单元另一物种的旧值，记为行错位。</li>
+    <li><b>合并规则。</b>v1.8 合格且可定位的站点用复核值（verified 层）。仅当 v1.8 对某文献没有任何 A 级焦点物种丰度时，才保留旧值（legacy 层）。v1.8 已有复核值但不满足纳入标准的旧站点一律剔除。</li>
+    <li><b>新站点定位与协变量。</b>优先解析原文坐标（点或范围中点）；否则按保护区名称匹配保护区面并取面内点，且须与文本省份一致。协变量与 15 号同一规则：保护地归属（面内、5 km 内邻近、文中写明但面未匹配），点与 5 km 缓冲内的海拔、年均温、年降水，按调查中年匹配的人类足迹（5 km 均值）。</li>
+  </ol>
+
+  <h3>5.2 焦点物种、纳入标准与物种池</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>项目</th><th>兽类</th><th>鸟类</th></tr></thead>
+    <tbody>
+      <tr><td>焦点物种</td><td>≥ 1 kg、相机可检出的地栖兽类（与 15、21 号一致）</td><td>地栖（AVONET 地栖或 EltonTraits 地面觅食 ≥ 33%，排除猛禽），且 ≥ 2 篇相机文献有记录</td></tr>
+      <tr><td>纳入标准</td><td>群落级清查；检出的焦点物种全部有丰度；≥ 4 种且食肉目、偶蹄目都出现；RAI 站点 ≥ 500 相机日</td><td>同左，但不要求特定目同时出现</td></tr>
+      <tr><td>站点物种池（零值来源）</td><td>IUCN 当代分布（presence 1–3）与站点 25 km 缓冲相交</td><td>观鸟记录中心与 eBird 记录：站点所在 0.25° 网格及相邻 8 格内合计 ≥ 2 条记录；已检出物种一并计入</td></tr>
+      <tr><td>“大型”阈值 / 特征类群</td><td>15 kg / 食肉目</td><td>1 kg（大型雉类）/ 鸡形目</td></tr>
+      <tr><td>占据率</td><td>21 号占据–检出模型的检出校正 ψ</td><td>池内朴素占据率（(检出 + 0.5) / (池内站点 + 1)）</td></tr>
+      <tr><td>系统发育</td><td>MamPhy MCC 树</td><td>Jetz et al. 2012 Hackett 骨架树</td></tr>
+      <tr><td>受威胁</td><td colspan="2">《中国生物多样性红色名录》CR、EN、VU</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">表 M1　兽类与鸟类分析口径。鸟类的网格池是“当代确有记录”的经验池，比分布图保守，但受观鸟努力影响；因此鸟类的“出现”分析以检出与网格记录为准，不与兽类的 IUCN 池直接比较绝对水平。</p>
+
+  <h3>5.3 站点层指标</h3>
+  <p>同一站点内各物种的 RAI 共用同一定义，因此以站点内份额为基本量，不受文献间 ×100 与 ×1000 等整体缩放误差影响：</p>
+  <div class="formula">p<sub>ij</sub> = A<sub>ij</sub> / Σ<sub>j</sub> A<sub>ij</sub>　　<sup>q</sup>D = (Σ p<sub>ij</sub><sup>q</sup>)<sup>1/(1−q)</sup></div>
+  <p>由份额计算：Hill 数（q = 0、1、2）、Berger–Parker 优势度（最大份额）、Pielou 均匀度（ln <sup>1</sup>D / ln <sup>0</sup>D）、受威胁种份额、大型物种份额，以及按份额加权的平均 log<sub>10</sub> 体重。</p>
+
+  <h3>5.4 稀有性与受威胁</h3>
+  <ol class="steps">
+    <li><b>局地丰度。</b>检出记录的 log 份额拟合交叉随机效应模型 log p<sub>ij</sub> ~ log<sub>10</sub> 体重 + (1 | 物种) + (1 | 站点)，取物种随机效应作为体重校正的局地丰度。检出但 RAI 四舍五入为 0 的记录，取同站点最小正份额的一半，仅用于对数尺度。</li>
+    <li><b>多度–占据。</b>系统发育线性回归（phylolm，Pagel λ）：logit ψ ~ 局地丰度 + 体重；物种须在 ≥ 3 个站点检出且在系统发育树中。</li>
+    <li><b>受威胁。</b>系统发育 logistic 回归（phyloglm，1,000 次 bootstrap）：受威胁 ~ 全国分布面积 + 占据率 + 局地丰度 + 体重，变量均标准化，并以非系统发育 GLM 对照。以三个维度是否低于中位数，划分 Rabinowitz 式稀有类型。</li>
+  </ol>
+
+  <h3>5.5 群落组成：保护地与人类足迹</h3>
+  <ol class="steps">
+    <li><b>主模型。</b>五个站点指标分别拟合：份额类用有序 beta 回归（ordbeta，可直接容纳 0 与 1；鸟类受威胁种份额 37% 为 0），平均体重用高斯模型，均含省份随机截距。协变量为海拔、年均温、年降水、log 相机日、调查年份和丰度类型。保护状态分三类：保护地内（含文中写明者）、邻近、保护地外。</li>
+    <li><b>总效应与直接效应。</b>保护地内的人类足迹本身更低，足迹可能是保护起作用的途径，因此分别报告不含足迹（总效应）与含足迹（直接效应）两种设定。效应以响应尺度的平均边际效应表示，五个响应做 Holm 校正。</li>
+    <li><b>稳健性。</b>
+      <ul class="plain">
+        <li>熵平衡：以经纬度代替区域哑变量，估计 ATT；对照过少时不收敛，则不报告。</li>
+        <li>严格保护定义：只用多边形匹配的站点。</li>
+        <li>指数空间随机场：替代省份随机截距，并检验残差 Moran's I。</li>
+        <li>缓冲检验：保护 × 足迹交互。</li>
+        <li>保护地属性：级别、面积与建立年限。</li>
+      </ul></li>
+  </ol>
+
+  <h3>5.6 物种层障碍式模型</h3>
+  <ul class="plain">
+    <li><b>出现部分</b>：期望池内的物种是否被检出，用二项 GLMM。</li>
+    <li><b>丰度部分</b>：已检出物种的 log 份额，用高斯 LMM。</li>
+  </ul>
+  <p>两部分的结构相同：</p>
+  <div class="formula">y<sub>ij</sub> ~ 保护 + 足迹 + 海拔 + 温度 + 体重 + 受威胁 + 足迹 × 体重 + 足迹 × 受威胁 + 保护 × 体重 + 保护 × 受威胁 + (1 | 站点) + (1 + 保护 + 足迹 + 海拔 + 温度 | 物种)</div>
+  <p>跨层交互检验体型和受威胁状态能否解释物种响应的差异。物种斜率另由不含性状交互的模型给出，用于斜率与体重的相关，以免把性状效应代入斜率造成循环论证。诊断用 DHARMa 残差，模拟时把随机效应固定在条件众数（非条件模拟会重抽随机效应，在随机效应方差大时误报离散）；敏感性分析包括学生 t 误差、只用 RAI 站点、只用 30 分钟阈值、严格保护定义，以及负二项伪计数（仅作方向对照）。</p>
+
+  <h3>5.7 统一口径的绝对相对丰度（兽类）</h3>
+  <p>只用 v1.8 每 100 相机工作日的 A/B 级可比值，站点须全部检出种都有统一口径值。分两个层次：</p>
+  <ul class="plain">
+    <li><b>物种层</b>：期望池内物种拟合 Tweedie GLMM（log 链接，未检出记 0），固定效应同上，另加 log 相机日与独立性阈值，含站点与物种随机效应。由足迹 × 体重交互得到不同体重下的足迹效应（每 SD 的 % 变化）。</li>
+    <li><b>站点层</b>：按体型分组汇总 RAI，拟合高斯 LMM。</li>
+  </ul>
+  <p>对照模型是只用检出记录的对数正态模型。</p>
+
+  <h3>5.8 剪影与图件规范</h3>
+  <p>物种剪影来自 PhyloPic（CC0 / 公共领域标记），只显示种、同物异名、属、同属，或经审定的同族、同科形态相近代用：如岩羚代斑羚与鬣羚，大角羊代岩羊，狍代麂类与毛冠鹿，原麝代獐，环颈雉代白鹇与锦鸡；鸟类雀形目可用同科剪影。代用清单、来源、许可与理由见剪影清单；目级与形态不符的图标不显示。图件宽 183 mm，Helvetica 5.5–8 pt；地图使用标准地图 GS(2024)0650。</p>
+</section>
+
 <section id="p1" class="part">
   <p class="eyebrow">Part Ⅰ · Data</p>
   <h2>Ⅰ 数据基础：中国红外相机文献数据库</h2>
@@ -283,6 +362,20 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
   <figure><img src="figs/L1_growth.jpg" alt="文献年度产出、累积数量、期刊分布与发表时滞" loading="lazy" width="1800" height="1328"><figcaption><b>图 Ⅰ-1　文献产出与增长。</b>年度产出（2026 年截至 10 月）、累积数量、期刊分布及野外结束到发表的时滞。</figcaption></figure>
   <figure><img src="figs/L2_spatial.jpg" alt="省级文献密度、调查单元落点与省级排名" loading="lazy" width="1800" height="1033"><figcaption><b>图 Ⅰ-2　文献的空间分布。</b>省级文献密度、调查单元落点、省级排名与记录物种数。</figcaption></figure>
   <figure><img src="figs/L3_rai.jpg" alt="RAI 报告值与复算值比较、可复现率" loading="lazy" width="1800" height="1672"><figcaption><b>图 Ⅰ-3　RAI 的可复现性。</b>报告值与复算值、按乘数和分母分组的可复现率、文献层可复现率分布。</figcaption></figure>
+</section>
+
+<section id="p1b" class="part">
+  <p class="eyebrow">Part Ⅰ+ · Verified database v1.8</p>
+  <h2>Ⅰ+ 原文复核数据库（v1.8）与数据质量</h2>
+  <p><span class="q">要回答的问题：</span>Ⅰ 中发现文献 RAI 的可复现性有限。逐篇回到原文复核后，已有数值改了多少？结论是否依赖于未经复核的数值？</p>
+  <p>v1.8 是对中文红外相机文献的逐篇原文复核库：315 篇，693 个调查单元，13,110 条测量。每条值都经两个模型独立抽取并与原文表格或证据句核对；8,179 条为 A 级（可直接分析）。其中 5,929 条按“每 100 相机工作日”统一口径换算并标注可比性，使跨研究比较绝对 RAI 成为可能。</p>
+  <ul class="findings">
+    <li><b>大多数旧值是对的。</b>共享的 144 篇文献中，5,100 条配对记录有 93.5% 与旧值一致（相对差 ≤ 5%）。</li>
+    <li><b>主要错误是“行错位”。</b>3.7% 的旧值实属同一调查单元内的另一物种，即表格逐行抽取时串行；另有 2.7% 为数值修正，0.1% 为 10 倍缩放。行错位会把丰度在物种间错配，份额分析无法消除，这是复核的主要收益。</li>
+    <li><b>合并规则保守。</b>v1.8 可定位的合格站点 102 个，直接采用复核值。v1.8 尚未抽出逐种值的旧站点保留旧值，共 83 个，标为 legacy。已有复核值但不满足纳入标准的 11 个旧站点被剔除。合计 185 个站点。鸟类按同一规则得到 164 个站点（复核 114 个，旧值补缺 50 个）。</li>
+    <li><b>结论在三个数据版本下方向一致。</b>旧版（158）、合并（185）、仅复核（102）用同一套脚本重跑。稀有性与受威胁、多度–占据、足迹降低受威胁种份额、保护地无差异，这些结论均不变。只用复核站点时，足迹对大型兽份额和平均体重的效应减弱为不显著，但出现部分的体型交互仍显著。</li>
+  </ul>
+  <figure><img src="figs/FigA5_verification_robustness.jpg" alt="站点数据层级、新旧值一致性、复核改动类别与三版稳健性" loading="lazy" width="2200" height="2284"><figcaption><b>图 Ⅰ+-1　原文复核只改动少数数值，主要结论稳健。</b>a 按数据层级着色的站点；b 5,054 条配对记录的旧值与复核值（对数轴）；c 复核改动的类别；d 三个数据版本下关键估计的 95% CI（空心表示 CI 含 0）。</figcaption></figure>
 </section>
 
 <section id="p2" class="part">
@@ -359,14 +452,29 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
 <section id="p6" class="part">
   <p class="eyebrow">Part Ⅵ · Structure and rarity</p>
   <h2>Ⅵ 群落结构与稀有性</h2>
-  <p><span class="q">要回答的问题：</span>在场的群落由谁主导，常见种与稀有种有什么区别。这部分只用物种组成与相对丰度都完整的 158 个群落级清查，并以站点内份额 p<sub>ij</sub> = A<sub>ij</sub> / Σ<sub>j</sub> A<sub>ij</sub> 为基本量：同一站点各物种的 RAI 共用同一定义，份额不受 Ⅰ 中发现的整体缩放误差影响。</p>
+  <p><span class="q">要回答的问题：</span>在场的群落由谁主导，常见种与稀有种有什么区别，兽类与鸟类是否相同。兽类分析 185 个、鸟类 164 个群落级清查，二者分别运行（方法见 5.2–5.4）。</p>
+
+  <h3>Ⅵ-A 兽类</h3>
   <ul class="findings">
-    <li><b>少数有蹄类主导。</b>份额最大的两个物种合计占探测的中位 66%；检出中位 11 种，但 Hill 有效物种数只有 3.6–4.5；119/158 个站点的优势种是偶蹄类，最常见的是小麂、野猪、毛冠鹿和赤麂。</li>
-    <li><b>多度–占据关系成立。</b>局地丰度高的物种在分布区内占据率也高（系统发育回归斜率 0.40 [0.16, 0.64]，p = 0.002）。</li>
-    <li><b>与受威胁相关的稀有性维度。</b>分布面积小（OR 0.52）和局地丰度低（OR 0.36）与受威胁相关，分布区内占据率无关（OR 1.11）。在 0、1、2、3 个维度上稀有的物种，受威胁比例依次为 25%、39%、75%、100%。这一关联部分是循环的，因为红色名录评估本身依据分布与种群。</li>
+    <li><b>少数有蹄类主导。</b>每站检出中位 11 种，但 Hill 有效物种数只有 4.5（q = 1）和 3.3（q = 2）。份额最大的两个物种合计占探测的中位 68%。142/185 个站点的优势种是偶蹄类，最常见的是野猪、小麂、毛冠鹿和海南麂。</li>
+    <li><b>多度–占据关系成立。</b>局地丰度高的物种在分布区内的检出校正占据率也高：系统发育回归斜率 0.41 [0.18, 0.64]，p &lt; 0.001。三个数据版本均为 0.40–0.41。</li>
+    <li><b>与受威胁相关的稀有性维度。</b>每 SD 的 OR：分布面积 0.42 [0.18, 0.79]，局地丰度 0.29 [0.11, 0.60]，分布区内占据率 1.31（不显著）。在 0、1、2、3 个维度上稀有的物种，受威胁比例依次为 25%、38%、80%、100%。</li>
   </ul>
-  <figure><img src="figs/FigA1_dominance_structure.jpg" alt="站点分布、纳入流程、秩–丰度曲线、优势种与有效物种数" loading="lazy" width="2200" height="1984"><figcaption><b>图 Ⅵ-1　少数有蹄类主导相机记录的群落。</b></figcaption></figure>
-  <figure><img src="figs/FigA2_commonness_rarity.jpg" alt="多度–占据关系、稀有性维度与受威胁" loading="lazy" width="2200" height="1803"><figcaption><b>图 Ⅵ-2　常见与稀有。</b>多度–占据关系、三维稀有性与受威胁的 OR、稀有维度的叠加与 Rabinowitz 式分类。</figcaption></figure>
+  <figure><img src="figs/FigA1_dominance_structure.jpg" alt="兽类站点分布、纳入流程、秩–丰度曲线、优势种与有效物种数" loading="lazy" width="2200" height="1984"><figcaption><b>图 Ⅵ-1　兽类：少数有蹄类主导相机记录的群落。</b>a 站点（按保护状态着色，大小为检出物种数）；b 逐步纳入；c 秩–丰度曲线；d 最常居首的物种（标签为居首站点数 / 检出站点数；麂属与毛冠鹿无审定剪影）；e Hill 有效物种数与检出物种数。</figcaption></figure>
+  <figure><img src="figs/FigA2_commonness_rarity.jpg" alt="兽类多度–占据关系、稀有性维度与受威胁" loading="lazy" width="2200" height="1803"><figcaption><b>图 Ⅵ-2　兽类：常见与稀有。</b>a 多度–占据关系（系统发育回归，带为 95% CI）；b 三维稀有性与受威胁的 OR（系统发育与非系统发育模型）；c 稀有维度叠加；d Rabinowitz 式稀有类型。</figcaption></figure>
+
+  <h3>Ⅵ-B 鸟类</h3>
+  <ul class="findings">
+    <li><b>大型雉类主导。</b>每站检出中位 19 种，Hill 有效物种数为 5.3 和 3.4。份额最大的两种合计占探测的中位 69%，鸡形目份额中位 64%。129/164 个站点的优势种是鸡形目，最常见的是白鹇（54 个站点）、红腹锦鸡（20）、紫啸鸫（16）、红腹角雉（15）和血雉（11）。</li>
+    <li><b>份额强烈偏向大个体。</b>log 份额随 log<sub>10</sub> 体重的斜率为 1.21 [1.01, 1.40]，体重每增加 10 倍，份额约增加 3.4 倍；兽类的对应斜率只有 0.12（不显著）。</li>
+    <li><b>多度–占据与稀有性。</b>多度–占据斜率 0.45 [0.35, 0.56]（池内朴素占据率；λ = 0.41）。受威胁与分布面积小（OR 0.24 [0.10, 0.60]）和局地丰度低（OR 0.23 [0.13, 0.51]）相关，与兽类方向一致。但 137 种中只有 11 种受威胁；朴素占据率与受威胁正相关（OR 5.7），可能是观鸟记录对隐蔽雉类记录不足造成的物种池偏倚，作探索性结果。</li>
+  </ul>
+  <figure><img src="figs/FigB1_dominance_structure.jpg" alt="鸟类站点分布、纳入流程、秩–丰度曲线、优势种与有效物种数" loading="lazy" width="2200" height="1984"><figcaption><b>图 Ⅵ-3　鸟类：鸡形目主导相机记录的地栖鸟类群落。</b>面板同图 Ⅵ-1；剪影只显示种、属或同属级匹配。</figcaption></figure>
+  <figure><img src="figs/FigB2_commonness_rarity.jpg" alt="鸟类多度–占据关系、稀有性维度与受威胁" loading="lazy" width="2200" height="1803"><figcaption><b>图 Ⅵ-4　鸟类：常见与稀有。</b>占据率为池内朴素占据率（未做检出校正），其余同图 Ⅵ-2。</figcaption></figure>
+
+  <h3>解读</h3>
+  <p>两类群都呈“少数物种占大头”的结构，这部分来自相机本身：相机对体型大、在地面活动的物种更敏感，RAI 同时混有丰度和可检测性 <span class="cite">(Sollmann et al. 2013)</span>。鸟类份额随体重陡增，提示鸟类 RAI 中的检测偏倚远大于兽类。针对中国森林红外相机鸟类监测的研究，正是从功能性状与系统发育角度分析这种检测偏倚的 <span class="cite">(He et al. 2027)</span>。因此，鸟类份额更适合比较同一物种在不同站点间的差异，不宜读作物种间的真实丰度排序。</p>
+  <p>稀有性与受威胁的关系在两类群中方向相同：分布面积小、局地丰度低的物种更可能受威胁。这一关联部分是循环的，因为红色名录评估本身依据分布与种群，所以它更多是对相机数据可信度的旁证，而非独立发现。</p>
 </section>
 
 <section id="p7" class="part">
@@ -376,12 +484,24 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
   <ul class="findings">
     <li><b>群落完整性跟温度走。</b>五维完整性的 beta 混合模型中，越暖的站点完整性越低（功能完整性 −0.55 / SD，95% CI −1.00 至 −0.09），当代人类足迹和保护状态均无可检出效应。南方温暖、开发历史长的地区期望物种多、清查最空，温度在这里很可能代表了历史上的清除，而非当代压力。</li>
     <li><b>是否被记录取决于调查是否到达分布区。</b>省级物种 × 省份二项模型中，分布区内的群落位点数（+1.17）、分布区占省比例（+0.92）和保护区比例（+0.86）为正，年均温为负（−1.04）。</li>
-    <li><b>群落组成按体型被人类足迹过滤。</b>相对丰度分析中，人类足迹每增加 1 SD，受威胁种份额下降 5.6 个百分点，大型兽类份额下降 9.5 个百分点，群落平均体重轻约 23%。物种层障碍式模型中，足迹 × 体重的交互在出现（−0.39）和相对丰度（−0.19）两部分都为负，并在所有敏感性分析中保持。</li>
+    <li><b>兽类：群落组成按体型被人类足迹过滤。</b>相对丰度分析中，人类足迹每增加 1 SD，受威胁种份额下降 6.8 个百分点，大型兽类份额下降 8.8 个百分点，群落平均体重轻约 21%。物种层障碍式模型中，足迹 × 体重的交互在出现（−0.38）和相对丰度（−0.13）两部分都为负。只用 102 个复核站点时，受威胁种份额的下降（−6.7 个百分点）和出现部分的体型交互（−0.28）仍然显著，大型兽份额与平均体重的效应减弱为不显著。</li>
+    <li><b>体型过滤包含替代成分。</b>v1.8 的每 100 相机日统一口径层使跨站点比较绝对 RAI 成为可能。Tweedie GLMM（64 个复核站点）显示，足迹每增加 1 SD，约 1.5 kg 物种的绝对 RAI 上升 48% [+1, +117]，100 kg 物种为 +6% [−26, +53]；物种斜率与体重负相关（ρ = −0.37，p = 0.03）。合并数据中 ≥ 15 kg 兽类的站点汇总 RAI 每 SD 下降 30% [−46, −11]。份额下降因此同时来自小型种增加与大型种减少，二者的相对权重仍需更多可比数据确定。</li>
+    <li><b>鸟类：足迹只压低大型鸟的份额。</b>足迹每增加 1 SD，≥ 1 kg 鸟类份额下降 5.2 个百分点 [0.8, 9.5]，空间随机场下为 −4.2（CI 含 0），平均体重与受威胁种份额无可检出变化。物种层的足迹 × 体重交互接近 0：出现部分 −0.09 [−0.20, +0.01]，丰度部分 −0.02；138 种的物种斜率与体重无关（ρ = −0.15，p = 0.07）。出现部分的足迹 × 受威胁交互为 +0.51 [−0.02, +1.04]：物种池改为只用独立于检出结果的网格池后，此前的显著正交互不再成立。</li>
   </ul>
-  <p>完整性不随足迹变化而组成随足迹变化，二者并不矛盾：足迹高的地方大型物种减少、小型常见物种增加，期望物种的总数变化不大，但群落由谁组成已经改变。只看物种在不在，会漏掉这种替换。</p>
+  <p>完整性不随足迹变化而组成随足迹变化，二者并不矛盾：足迹高的地方小型物种的绝对活动增加、大型物种的份额减少，期望物种的总数变化不大，但群落由谁组成已经改变。只看物种在不在，会漏掉这种替换。</p>
   <figure><img src="figs/E2_drivers.jpg" alt="五维完整性的驱动因素" loading="lazy" width="1800" height="1229"><figcaption><b>图 Ⅶ-1　群落完整性的驱动因素。</b>beta 混合模型的标准化系数，及完整性随人类足迹的边际预测。</figcaption></figure>
   <figure><img src="figs/P5_drivers.jpg" alt="期望物种是否被记录的驱动因素" loading="lazy" width="1681" height="1800"><figcaption><b>图 Ⅶ-2　期望物种是否被记录（省级）。</b>物种 × 省份二项 GLMM，762 对，含敏感性模型。</figcaption></figure>
   <figure><img src="figs/FigA4_winners_losers.jpg" alt="人类足迹梯度上的物种分化" loading="lazy" width="2200" height="1924"><figcaption><b>图 Ⅶ-3　人类足迹按体型过滤物种。</b>物种斜率来自不含性状的模型，避免循环论证；单个物种的置信区间大多跨 0，稳健的是体型梯度。</figcaption></figure>
+  <figure><img src="figs/FigA6_absolute_abundance.jpg" alt="统一口径绝对 RAI 随人类足迹与体重的变化" loading="lazy" width="2200" height="1924"><figcaption><b>图 Ⅶ-4　统一口径下小型兽的绝对 RAI 随足迹上升。</b>a 四个代表体重的预测曲线；b 足迹效应随体重的变化（复核站点与合并数据）；c 站点层分体型汇总 RAI 的响应；d 不含性状模型的物种斜率。</figcaption></figure>
+  <figure><img src="figs/FigB4_winners_losers.jpg" alt="鸟类物种对人类足迹的响应" loading="lazy" width="2200" height="1924"><figcaption><b>图 Ⅶ-5　鸟类：物种对足迹的响应与体型无关。</b>面板同图 Ⅶ-3；物种斜率均不显著，体型交互接近 0。</figcaption></figure>
+  <h3>解读</h3>
+  <p>人类足迹对兽类的体型过滤强、对鸟类弱。可能的原因有三：</p>
+  <ul class="plain">
+    <li>兽类中受足迹影响最大的是大型有蹄类和食肉类，它们是狩猎和栖息地丧失的主要对象；</li>
+    <li>相机记录的地栖鸟类以中小型雀形目和雉类为主，体型跨度比兽类小；</li>
+    <li>鸟类的检测偏倚可能掩盖了部分丰度变化。</li>
+  </ul>
+  <p>绝对丰度分析进一步表明，兽类份额的“小型化”有一部分来自小型种绝对 RAI 的上升，而不全是大型种的绝对减少。</p>
 </section>
 
 <section id="p8" class="part">
@@ -393,11 +513,21 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
     <li><b>食肉动物在保护地内同样沉默。</b>云豹在 111 个充分调查的保护地站点中 110 个沉默，豺 36/37，金猫 42/45，狼 90/111，豹 28/40。这与何杰坤团队报告的保护地内食肉动物分布区收缩一致。</li>
     <li><b>反复调查仍未记录。</b>省级分析中 223 个未记录组合有 113 个（受威胁 49 个）在分布区内已有 ≥ 3 个群落位点；云豹在 15 个期望省份中只有 2 省有记录。</li>
     <li><b>营养级降级：未重现。</b>有顶级捕食者与无顶级捕食者的站点间，中型食肉动物与非野猪有蹄类的 RAI 没有差异。这是置信区间较宽的零结果，文献 RAI 的口径噪声可能掩盖了真实信号，并不否定基于标准化监测网络的结论 <span class="cite">(Liu et al. 2025)</span>。</li>
-    <li><b>组成：保护状态本身无关，也没有缓冲。</b>保护地内的人类足迹确实更低（低 0.48 SD），但五项组成指标在保护地内外都没有显著差异（Holm 校正；严格定义和空间随机场下一致）。足迹的负效应在保护地内同样显著，保护 × 足迹交互的 p 值为 0.43–0.99。保护地外只有 21 个站点，现有数据只能排除约 8 个百分点以上的差异。</li>
+    <li><b>兽类组成：保护状态本身无关，也没有缓冲。</b>保护地内的人类足迹确实更低（低 0.43 SD），但五项组成指标在保护地内外都没有显著差异（Holm 校正；严格定义和空间随机场下一致）。足迹的负效应在保护地内同样显著，保护 × 足迹交互的 p 值为 0.23–0.75。保护地外只有 21 个站点（仅复核站点中只有 6 个），现有数据只能排除约 8–12 个百分点以上的差异。</li>
+    <li><b>鸟类：同样没有可检出的保护效应，但有一条值得追踪的线索。</b>164 个站点中保护地内 121 个、邻近 24 个、保护地外 19 个；五项组成指标的保护效应均不显著（受威胁种份额 −0.7 个百分点，大型鸟份额 −3.4 个百分点）。缓冲检验中，保护地外大型鸟份额随足迹下降（−0.59 / SD，p = 0.001），保护地内平缓（−0.11），交互名义 p = 0.018，Holm 校正后 0.054。保护地建立越久，大型鸟份额越高（每 SD 年限 +0.41 [0.15, 0.66]，logit 尺度；n = 74 个多边形内站点）。这与“保护地对雉类等大型地栖鸟有长期累积效应”的假说一致，需要时间序列数据检验。</li>
   </ul>
   <figure><img src="figs/E4_pa.jpg" alt="保护地级别、保护地内外的食肉动物沉默与营养结构" loading="lazy" width="1800" height="1623"><figcaption><b>图 Ⅷ-1　保护地与营养结构。</b>按保护级别的受威胁加权完整性、保护地内外食肉动物的沉默比例、有无顶级捕食者站点的 RAI 比较。</figcaption></figure>
   <figure><img src="figs/P4_reserve.jpg" alt="未记录物种、调查证据与保护区" loading="lazy" width="1800" height="1653"><figcaption><b>图 Ⅷ-2　未记录物种的保护区诊断（省级）。</b>按调查证据与保护区状态分类的未记录组合及对应的行动建议。</figcaption></figure>
   <figure><img src="figs/FigA3_protection_footprint.jpg" alt="保护状态与人类足迹对群落组成的影响" loading="lazy" width="2200" height="1683"><figcaption><b>图 Ⅷ-3　保护状态本身无关，人类足迹决定群落组成。</b>协变量差异、四种设定下的保护效应、足迹效应、部分效应曲线与缓冲检验。</figcaption></figure>
+  <figure><img src="figs/FigB3_protection_footprint.jpg" alt="鸟类保护状态与人类足迹对群落组成的影响" loading="lazy" width="2200" height="1683"><figcaption><b>图 Ⅷ-4　鸟类：保护状态与人类足迹。</b>面板同图 Ⅷ-3；保护地外对照 19 个，熵平衡不收敛，未报告加权估计。</figcaption></figure>
+  <h3>解读</h3>
+  <p>在完整性、食肉动物沉默和群落组成三个层面，兽类与鸟类都找不到可检出的保护效应。这不等于保护地无效：</p>
+  <ul class="plain">
+    <li>保护地外的对照很少，兽类 21 个、鸟类 19 个，只复核站点时兽类只有 6 个；</li>
+    <li>足迹本身就是保护起作用的途径之一，而保护地内足迹确实更低；</li>
+    <li>截面数据看不到保护前后的变化。</li>
+  </ul>
+  <p>更可靠的检验需要保护地内外配对的长期监测，或保护地建立前后的对比。</p>
 </section>
 
 <section id="p9" class="part">
@@ -421,7 +551,23 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
     <li><b>不同响应对应不同驱动。</b>“在不在”跟温度（历史清除的代理）走，“组成如何”跟当代人类足迹走。两者结合，说明既有历史遗留的缺失，也有正在进行的替换。</li>
     <li><b>保护状态本身不能区分结果。</b>在完整性、食肉动物沉默和群落组成三个层面，保护地内外都没有可检出的差异，人类足迹的负效应在保护地内同样存在。这与何杰坤团队关于保护地内食肉动物分布区收缩的结论一致。提示评估保护成效时，压力是否被有效降低可能比是否位于保护地内更关键。</li>
     <li><b>证据本身有空白。</b>英文文献收录 43%，高丰富度网格 84% 无调查，国家级保护地按面积只有 38% 有调查。以上结论适用于已调查的区域，空白区需要新的调查来检验。</li>
+    <li><b>鸟类给出不同的图景。</b>地栖鸟类群落同样由少数大型雉类主导，稀有性与受威胁的关系也相同；但人类足迹只压低大型鸟的份额，物种层没有体型梯度。兽类的体型过滤因此不是“相机数据的普遍偏倚”，而是兽类特有的格局。</li>
   </ol>
+  <h3>兽类与鸟类对照</h3>
+  <figure><img src="figs/FigC1_mammal_bird_comparison.jpg" alt="兽类与鸟类群落结构、稀有性与组成响应对照" loading="lazy" width="2200" height="1623"><figcaption><b>图 S-1　兽类与鸟类对照。</b>a 站点层优势度、均匀度与物种数；b 稀有性与物种层响应的系数；c 足迹（每 SD）与保护对组成份额的效应（百分点）。均为 v1.8 合并数据；空心表示 95% CI 含 0。</figcaption></figure>
+  <div class="scroll"><table>
+    <thead><tr><th>结论</th><th>兽类（185 站点）</th><th>鸟类（164 站点）</th></tr></thead>
+    <tbody>
+      <tr><td>少数物种主导</td><td>前两种中位 68%；有效物种 4.5 / 3.3</td><td>前两种中位 69%；有效物种 5.3 / 3.4</td></tr>
+      <tr><td>多度–占据</td><td>0.41 [0.18, 0.64]</td><td>0.45 [0.35, 0.56]（朴素占据）</td></tr>
+      <tr><td>受威胁 ~ 分布面积 / 局地丰度（OR）</td><td>0.42 / 0.29</td><td>0.24 / 0.23</td></tr>
+      <tr><td>足迹：受威胁种份额（每 SD）</td><td>−6.8 个百分点*</td><td>−1.0 个百分点</td></tr>
+      <tr><td>足迹：大型物种份额（每 SD）</td><td>−8.8 个百分点*（≥ 15 kg）</td><td>−5.2 个百分点*（≥ 1 kg）</td></tr>
+      <tr><td>足迹 × 体重（出现）</td><td>−0.38*</td><td>−0.09</td></tr>
+      <tr><td>保护效应</td><td>均不显著</td><td>均不显著</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">* 95% CI 不含 0。鸟类在合并（164）与仅复核（114）两版之间结论一致。</p>
 </section>
 
 <section id="rigor">
@@ -439,6 +585,8 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
       <tr><td>多重比较</td><td>多个响应的 Holm 校正（证据库的探索性分析另附 Holm 调整值）</td></tr>
       <tr><td>敏感性</td><td>期望池（10 / 25 / 50 km、仅 Extant、Beals 共现池）；检出阈值 0.80–0.95；物种池口径；RAI 来源与阈值；严格保护定义</td></tr>
       <tr><td>循环论证</td><td>物种斜率与体重的相关只用不含性状的模型；受威胁与稀有性的关联注明部分循环</td></tr>
+      <tr><td>数据核验</td><td>v1.8 原文复核值与旧值逐条比对；旧版、合并、仅复核三个数据版本重跑同一套模型并对照</td></tr>
+      <tr><td>核查（2026-11-28）</td><td>出现部分的物种池独立于检出结果；份额类改用有序 beta；DHARMa 条件模拟诊断；不可估计的边际效应记为缺失；全流程脚本逐个检查退出码（详见 AUDIT_R3）</td></tr>
       <tr><td>检验功效</td><td>报告置信区间宽度，不把“无显著差异”写成“无效应”</td></tr>
     </tbody>
   </table></div>
@@ -451,7 +599,8 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
     <li><b>文献不是随机样本。</b>英文文献收录约四成，中文期刊尚需知网补检；调查集中在少数山地和保护地。</li>
     <li><b>分布图误差。</b>IUCN 分布图粒度粗，“沉默”或“多半不在”中有一部分是制图误差；共现池把沉默率降低约三分之一，但物种排序与食肉动物效应不变。</li>
     <li><b>检出模型的假设。</b>单次清查中占据与检出的区分依赖努力梯度和函数形式；检出率仅 51 种可单独估计，其余借用中位数。</li>
-    <li><b>RAI 口径。</b>份额能消除整体缩放差异，不能消除物种间可检测性差异。</li>
+    <li><b>RAI 口径。</b>份额能消除整体缩放差异，不能消除物种间可检测性差异。绝对 RAI 分析依赖 v1.8 的统一口径层，研究间残余差异只能由站点随机效应吸收。</li>
+    <li><b>复核覆盖。</b>185 个站点中 83 个仍用未经原文复核的旧值；只用复核站点时部分体型效应减弱，正文以三版一致的结论为主。</li>
     <li><b>保护效应的功效。</b>保护地外站点少（相对丰度分析中 21 个，证据库中 106 个），人类足迹可能是保护的中介，调整后可能低估总效应。</li>
     <li><b>时间与空间精度。</b>人类足迹为 5 km 均值并按最近年份匹配；部分坐标为研究区中点；截面数据不能推断时间趋势。</li>
   </ul>
@@ -471,7 +620,16 @@ Rscript 16_coverage/scripts/03_spatial_coverage.R            # 至 11_composite_
 # Ⅳ、Ⅴ 省级与站点完整度(占据模型 occ_effort.stan)
 Rscript 21_province_completeness/scripts/01_build_province_pool.R   # 至 11_chao2_province.R
 # Ⅵ–Ⅷ 相对丰度、驱动与保护
-Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R</pre>
+Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R
+# Ⅰ+ v1.8 原文复核数据库整合与绝对 RAI
+python3 -I 27_database_v1.8/scripts/01_extract_v18.py raw/camera_trap_v1.0.db data
+Rscript 27_database_v1.8/scripts/02_qc_compare.R             # 至 05_merge_v18.R
+RA22_VER=v18 Rscript 22_relative_abundance/scripts/02_structure_rarity.R   # 至 05d_figA4.R
+Rscript 27_database_v1.8/scripts/06_absolute_rai.R           # 至 08_figures.R
+# 鸟类(与兽类分开)
+RA22_TAXON=bird Rscript 27_database_v1.8/scripts/09_build_birds_v18.R   # 04(定位)、10_merge_birds_v18.R
+RA22_TAXON=bird RA22_VER=v18 Rscript 22_relative_abundance/scripts/02_structure_rarity.R   # 至 05d
+Rscript 27_database_v1.8/scripts/11_fig_taxon_compare.R      # 兽鸟对照</pre>
   </div>
   <p>环境：R 4.5.1；glmmTMB 1.1.14、lme4 1.1.37、brms 2.23.0、cmdstanr 0.8.0、marginaleffects 0.32.0、DHARMa 0.4.7、phylolm 2.6.5、iNEXT、spdep 1.4.1、sf 1.0.23。所有地图使用标准地图 GS(2024)0650。分析代码与数据未在本页公开；逐站点物种组成、站点坐标与 IUCN 派生的期望池不对外分发。</p>
 </section>
@@ -481,6 +639,7 @@ Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R</
   <h2>下一步</h2>
   <ol class="steps">
     <li>补齐文献：中文期刊在知网补检，复核 189 篇候选遗漏英文文献与 521 条剔除记录。</li>
+    <li>在 v1.8 中补抽 45 篇已有 RAI 但尚无逐种复核值的文献，并为 19 篇合格但无坐标的文献补定位，使全部站点进入复核层。</li>
     <li>补充保护地外的群落清查，提高保护效应的检验功效。</li>
     <li>把人类足迹拆成道路、农田、人口与夜间灯光，识别驱动体型过滤的压力来源。</li>
     <li>对多年调查的站点做时间序列，检验大型兽类和食肉动物是否在持续减少。</li>
@@ -492,7 +651,7 @@ Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R</
 <section id="refs">
   <p class="eyebrow">References</p>
   <h2>参考文献</h2>
-  <p class="note">DOI 于 2026-10-19 经 Crossref 核实；Rabinowitz 1981 为书章，Zhu et al. 2026 为预印本。</p>
+  <p class="note">DOI 经 Crossref 核实（2026-10-19；He et al. 2027 于 2026-11-27 补核）；Rabinowitz 1981 为书章，Zhu et al. 2026 为预印本。</p>
   <ol class="refs">
     <li>Ahumada JA, et al. (2011) Community structure and diversity of tropical forest mammals: data from a global camera trap network. Phil Trans R Soc B 366:2703–2711. <a href="https://doi.org/10.1098/rstb.2011.0115">doi:10.1098/rstb.2011.0115</a></li>
     <li>Beaudrot L, et al. (2016) Standardized assessment of biodiversity trends in tropical forest protected areas: the end is not in sight. PLoS Biol 14:e1002357. <a href="https://doi.org/10.1371/journal.pbio.1002357">doi:10.1371/journal.pbio.1002357</a></li>
@@ -504,6 +663,7 @@ Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R</
     <li>Gaston KJ, et al. (2000) Abundance–occupancy relationships. J Appl Ecol 37:39–59. <a href="https://doi.org/10.1046/j.1365-2664.2000.00485.x">doi:10.1046/j.1365-2664.2000.00485.x</a></li>
     <li>Geldmann J, et al. (2019) A global-level assessment of the effectiveness of protected areas at resisting anthropogenic pressures. PNAS 116:23209–23215. <a href="https://doi.org/10.1073/pnas.1908221116">doi:10.1073/pnas.1908221116</a></li>
     <li>He J, Zhang L, Yu J, Wang F, Xiao Z, Liu J (2026) Widespread range contraction of carnivores in protected areas of China. Nat Sustain 9:1188–1197. <a href="https://doi.org/10.1038/s41893-026-01855-2">doi:10.1038/s41893-026-01855-2</a></li>
+    <li>He M, Zhou Y, Zhang H, Hu J, Yao N, Su H (2027) Detection bias in monitoring birds by camera trapping in Chinese forests: an integrated analysis of functional traits and phylogeny. Avian Res 18:100431. <a href="https://doi.org/10.1016/j.avrs.2026.100431">doi:10.1016/j.avrs.2026.100431</a></li>
     <li>Jiang Z (2015) China renews its vertebrate Red List. Oryx 49:14–15. <a href="https://doi.org/10.1017/s0030605314000933">doi:10.1017/s0030605314000933</a></li>
     <li>Jones KR, et al. (2018) One-third of global protected land is under intense human pressure. Science 360:788–791. <a href="https://doi.org/10.1126/science.aap9565">doi:10.1126/science.aap9565</a></li>
     <li>Kays R, et al. (2020) An empirical evaluation of camera trap study design: how many, how long and when? Methods Ecol Evol 11:700–713. <a href="https://doi.org/10.1111/2041-210X.13370">doi:10.1111/2041-210X.13370</a></li>
