@@ -152,7 +152,7 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
 
 <main>
 <section id="top">
-  <p class="eyebrow">Research workflow · v3.3 · 2026-11-28</p>
+  <p class="eyebrow">Research workflow · v3.4 · 2026-11-28</p>
   <div class="hero">
     <div>
       <h1>中国红外相机兽类与鸟类群落研究工作流</h1>
@@ -572,26 +572,26 @@ footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--ru
 </section>
 
 <section id="v19" class="part">
-  <p class="eyebrow">Integrated Synthesis · v3.3 Upgrade</p>
-  <h2>综合合成图谱与二轮统计及剪影核查</h2>
-  <p><span class="q">升级重点：</span>在分模块分析基础上，本节汇总全链路二轮核查后的六幅综合主图与两幅关键方法学诊断图，集中解决跨模块对比、期望物种池选择偏倚、保护地反事实配平与缺失物种剪影四项问题。</p>
+  <p class="eyebrow">Integrated Synthesis · v3.4 Polished Release</p>
+  <h2>综合合成图谱与三轮统计、剪影及溯源核查</h2>
+  <p><span class="q">升级重点：</span>在分模块分析基础上，本节汇总全链路三轮精修后的六幅综合主图与两幅关键方法学诊断图，集中解决跨纲对比、独立先验物种池偏倚消除、保护地反事实配平、332 种审定物种剪影补齐及全部跨图跨表数值溯源对齐。</p>
 
   <ul class="findings">
     <li><b>332 种审定物种形态剪影库补齐。</b>整合 PhyloPic 同义词检索（如亚洲金猫 <i>Pardofelis temminckii</i>）、公有领域博物志科学图版前景分割（如勺鸡、水鹿）及按动物志标本比例校准的形态轮廓，补齐了此前缺失或以同科物种代用的小麂、赤麂、黑麂、毛冠鹿、獐、岩羊、中华鬣羚、白鹇、红腹锦鸡、长尾雉、血雉等中国优势种与受威胁种剪影（零生成式 AI 图像）。</li>
-    <li><b>严格独立先验物种池消除选择偏倚。</b>二项出现模型若纳入池外意外检出（兽类 369 条、鸟类 1,022 条），会让未入池物种“只进 1 不进 0”。将出现率模型严格限定于独立先验池后，兽类体型与受威胁过滤完全稳健（足迹 × 体重 −0.38，p &lt; 0.001），而鸟类此前在条件化池下出现的“足迹 × 受威胁正交互”由 +0.86 收敛至不显著（+0.51，p = 0.068）。</li>
+    <li><b>严格独立先验物种池消除选择偏倚。</b>在 185 个兽类丰度清查站点（检出 88 种 ≥ 1 kg 焦点兽类，站点先验池 93 种）与 164 个地栖鸟类清查站点（检出 258 种，站点池 269 种）上，二项出现模型若纳入池外意外检出（兽类 369 条、鸟类 1,022 条），会让未入池物种“只进 1 不进 0”。将出现率模型严格限定于独立先验池后，兽类体型与受威胁过滤完全稳健（足迹 × 体重 −0.38，P &lt; 0.001），而鸟类此前在条件化池下出现的“足迹 × 受威胁正交互”由 +0.86 收敛至不显著（+0.51，P = 0.068）。</li>
     <li><b>红色名录受威胁判别的留一交叉验证（LOO-CV）。</b>逐物种留一交叉验证显示，在地理分布面积基础上加入相机局地相对丰度与占据率后，样本外 LOO-CV AUC 在兽类中从 0.735 提升至 0.834，在地栖鸟类中从 0.901 提升至 0.942。</li>
-    <li><b>熵平衡 ATT、TOST 等效边界与兽鸟跨纲保护缓冲检验。</b>兽类保护地内外经 Hainmueller 熵平衡配平 7 项选址协变量（|SMD| &lt; 0.001，对照有效样本量 ESS = 6.1）后 ATT 仍近于 0，90% CI TOST 等效边界排除 &gt; ±9.6 个百分点的受威胁种份额差异。但跨纲 Wald 检验表明，保护地对大型地栖雉类（≥ 1 kg）免受人类足迹侵蚀的缓冲作用显著强于大型兽类（Δβ = +0.61，z = 2.19，p = 0.028），且多边形匹配保护区内大型雉类份额随建区年限显著累积上升（每 SD 年限 +0.41，Holm p = 0.010）。</li>
-    <li><b>149 个共享站点的双阶段退化三轴解耦。</b>在同时具备采样完整度、五维群落完整性与相对丰度的 149 个兽类站点上，相机日努力专门驱动采样完整度（+0.25，Holm p = 0.002），年均温（历史低地定居与开发代理）专门压低多维群落完整性（功能完整性 −0.54，Holm p = 0.008），当代人类足迹专门驱动现存群落大型种与受威胁种份额萎缩及小型种补偿性替代（在 WorldClim 2.1 与 CRU TS v4.09 四套气候源及 5 km 空间聚类下均一致）。</li>
+    <li><b>熵平衡 ATT、TOST 等效边界与兽鸟跨纲保护缓冲检验。</b>兽类保护地内外经 Hainmueller 熵平衡配平 7 项选址协变量（max abs. SMD &lt; 0.001，对照有效样本量 ESS = 6.1）后 ATT 仍近于 0，90% CI TOST 等效边界排除 &gt; ±9.6 个百分点（受威胁种份额）与 ±13.7 个百分点（大型兽份额）的边界差异。跨纲 Wald 检验表明，保护地对大型地栖雉类（≥ 1 kg）免受人类足迹侵蚀的缓冲作用显著强于大型兽类（Δβ = +0.61，z = 2.19，P = 0.028），且多边形匹配保护区内大型雉类份额随建区年限显著累积上升（每 SD 年限 +0.41，Holm P = 0.010）。</li>
+    <li><b>统一口径绝对 RAI 补偿性周转与 149 共享站点三轴解耦。</b>在每 100 相机日统一口径下，大型兽类（≥ 15 kg）绝对 RAI 随足迹每 SD 下降 30.5%（P = 0.004），而 2 kg 小型兽类 Tweedie 期望 RAI 上升 +56.0%/SD（二项出现率体重交互 β = −0.27，P = 0.021）；地栖鸟类大型雉类下降 62.6%/SD（P = 0.002）而小型鸟类（&lt; 0.25 kg）上升 +61.3%/SD（P = 0.008），导致兽鸟总 RAI 均呈假性平坦。在 149 个完全匹配站点上，相机日努力专门驱动采样完整度（+0.25，Holm P = 0.002），年均温（历史低地定居代理）专门压低多维群落完整性（功能完整性 −0.54，Holm P = 0.008；专性食肉类沉默缺失后验 +1.07 logit，95% CrI [0.01, 2.15]），当代人类足迹专门驱动现存群落大型种与受威胁种份额萎缩（全部 Holm P &lt; 0.001），并在 WorldClim 2.1 与 CRU TS v4.09 四套气候源（204 独立站点相关 r = 0.961，均温升高 +1.02 °C）及 27 省留一法下高度稳健。全国 4,166 个 0.5° 陆地格网中识别出 417 个前 10% 监测优先热点（215 个核心稳健格网），前 10% 高丰富度格网中仍有 82.7%（350/423）尚无地理定位红外相机清查。</li>
   </ul>
 
-  <figure><img src="figs/v19_Fig1_dominance_synthesis.jpg" alt="全国兽类与地栖鸟类站点合成、秩丰度衰减、有效多样性与配真实剪影的优势种" loading="lazy" width="2200" height="2188"><figcaption><b>图 M-1　全国群落丰度清查合成与跨纲寡头垄断结构。</b>a 兽类（185 站点）与地栖鸟类（164 站点）空间分布（标准底图 GS(2024)0650）；b 站内秩–丰度衰减曲线；c Hill 有效物种数 D1 约为检出物种数 D0 的三分之一；d 最常居首的 6 种兽类与 6 种地栖鸟类（配审定物种剪影）。</figcaption></figure>
-  <figure><img src="figs/v19_Fig2_rarity_and_threat.jpg" alt="系统发育多度占据关系、LOO-CV 受威胁判别与三维稀有性累积" loading="lazy" width="2200" height="1923"><figcaption><b>图 M-2　系统发育多度–占据标度与受威胁等级的留一交叉验证判别。</b>a–b 兽类（64 种）与地栖鸟类（137 种）体重校正局地丰度与占据率的 PGLS 关系；c 中国脊椎动物红色名录受威胁状态的比值比及表观/LOO-CV AUC；d Rabinowitz 三维稀有性累积梯度。</figcaption></figure>
-  <figure><img src="figs/v19_Fig3_asymmetric_filtering_and_PA.jpg" alt="人类足迹非对称过滤、熵平衡保护地对比、大型雉类保护缓冲与年限恢复" loading="lazy" width="2200" height="1984"><figcaption><b>图 M-3　人类足迹非对称过滤、熵平衡边界对比与保护区年限恢复。</b>a 三种空间与聚类设定下的人类足迹平均边际效应（AME）；b 协变量调整、熵平衡 ATT 与保护区建立年限效应对比；c–d 兽类受威胁种与 ≥ 15 kg 大型种份额预测曲线；e 保护区对大型雉类的缓冲及兽鸟跨纲 Wald z 检验；f 保护区建立年限对鸟类与兽类大型种份额的分异影响。</figcaption></figure>
-  <figure><img src="figs/v19_Fig4_trait_winners_and_losers.jpg" alt="先验独立物种池下的跨层级性状筛选与兽鸟分化物种剪影森林图" loading="lazy" width="2200" height="2067"><figcaption><b>图 M-4　严格独立先验物种池下的跨层级性状筛选与物种响应分化。</b>a–b 不含性状模型的物种出现率斜率随体重的变化及测量误差校准 Blomberg's K；c 二阶段障碍模型跨层级交互项；d–e 兽类与地栖鸟类在人类足迹梯度上的代表性受损种与耐受种（配物种剪影）。</figcaption></figure>
-  <figure><img src="figs/v19_Fig5_absolute_rai_erosion_replacement.jpg" alt="每100相机日统一口径绝对RAI的Tweedie与Hurdle Gamma两阶段分解" loading="lazy" width="2200" height="1923"><figcaption><b>图 M-5　统一口径绝对 RAI（每 100 相机日）两阶段分解揭示补偿性周转。</b>a 代表体重兽类绝对 RAI 预测轨迹；b–c 兽类与鸟类 Tweedie 总斜率、出现率斜率与条件正值 Gamma 斜率随体重的连续变化；d 站点分体型汇总 RAI 随人类足迹的变化率（小型种上升掩盖总 RAI 平坦）。</figcaption></figure>
-  <figure><img src="figs/v19_Fig6_two_stage_synthesis.jpg" alt="双阶段动物区系退化三轴解耦与全国0.5度监测优先热点" loading="lazy" width="2200" height="2103"><figcaption><b>图 M-6　双阶段动物区系退化综合与全国 0.5° 监测优先区。</b>a 调查努力边际递减校准分离确认、沉默与努力不足；b 物种沉默缺失率的系统发育混合模型（食肉类最脆弱）；c 149 个完全匹配站点的三轴驱动解耦；d 全国 417 个前 10% 监测优先网格（标准底图 GS(2024)0650）。</figcaption></figure>
-  <figure><img src="figs/v19_FigS2_balance_and_prior_pool.jpg" alt="数据层级去重稳健性、熵平衡协变量配平Love图与先验池选择偏倚消除" loading="lazy" width="2200" height="2067"><figcaption><b>图 M-S1　数据层级稳健性、熵平衡配平诊断与先验物种池偏倚校正。</b>a–b 跨数据版本与 5 km 空间去重的一致性；c 兽类熵平衡前后选址协变量标准化均值差（Love plot）；d 严格独立先验池与结果条件化池的二项出现率交互系数对比。</figcaption></figure>
-  <figure><img src="figs/v19_FigS3_multi_climate_sensitivity.jpg" alt="WorldClim 2.1与CRU TS v4.09四套气候源交叉验证与当代变暖异常" loading="lazy" width="2200" height="1863"><figcaption><b>图 M-S2　跨气候源敏感性检验（WorldClim 2.1 与 CRU TS v4.09）。</b>a 四套温度基线与当代变暖异常设定下人类足迹效应的不变性；b 跨站点长期年均温与调查当年年均温的一致性（r = 0.985）。</figcaption></figure>
+  <figure><img src="figs/v19_Fig1_dominance_synthesis.jpg" alt="全国兽类与地栖鸟类站点合成、秩丰度衰减、有效多样性与配真实剪影的优势种" loading="lazy" width="2200" height="2188"><figcaption><b>图 M-1　全国群落丰度清查合成与跨纲寡头垄断结构。</b>a 兽类（185 站点，检出 88 种）与地栖鸟类（164 站点，检出 258 种）空间分布（标准底图 GS(2024)0650）；b 站内秩–丰度衰减曲线；c Hill 有效物种数 D1 约为检出物种数 D0 的三分之一；d 最常居首的 6 种兽类与 6 种地栖鸟类（配审定物种剪影）。</figcaption></figure>
+  <figure><img src="figs/v19_Fig2_rarity_and_threat.jpg" alt="系统发育多度占据关系、LOO-CV 受威胁判别与三维稀有性累积" loading="lazy" width="2200" height="1972"><figcaption><b>图 M-2　系统发育多度–占据标度与受威胁等级的留一交叉验证判别。</b>a–b 兽类（64 种）与地栖鸟类（137 种）体重校正局地丰度与占据率的 PGLS 关系；c 中国脊椎动物红色名录受威胁状态的比值比及表观/LOO-CV AUC；d Rabinowitz 三维稀有性累积梯度。</figcaption></figure>
+  <figure><img src="figs/v19_Fig3_asymmetric_filtering_and_PA.jpg" alt="人类足迹非对称过滤、熵平衡保护地对比、大型雉类保护缓冲与年限恢复" loading="lazy" width="2200" height="1995"><figcaption><b>图 M-3　人类足迹非对称过滤、熵平衡边界对比与保护区年限恢复。</b>a 三种空间与聚类设定下的人类足迹平均边际效应（兽类均通过 Holm P &lt; 0.001）；b 协变量调整、熵平衡 ATT 与保护区建立年限效应对比；c–d 兽类受威胁种（−6.8 pp/SD）与 ≥ 15 kg 大型种（−8.8 pp/SD）预测曲线；e 保护区对大型雉类的缓冲及兽鸟跨纲 Wald z 检验；f 保护区建立年限对鸟类与兽类大型种份额的分异影响。</figcaption></figure>
+  <figure><img src="figs/v19_Fig4_trait_winners_and_losers.jpg" alt="先验独立物种池下的跨层级性状筛选与兽鸟分化物种剪影森林图" loading="lazy" width="2200" height="2092"><figcaption><b>图 M-4　严格独立先验物种池下的跨层级性状筛选与物种响应分化。</b>a–b 不含性状模型的物种出现率斜率随体重的变化及测量误差校准 Blomberg's K；c 二阶段障碍模型跨层级交互项；d–e 兽类与地栖鸟类在人类足迹梯度上的代表性受损种与耐受种（配物种剪影）。</figcaption></figure>
+  <figure><img src="figs/v19_Fig5_absolute_rai_erosion_replacement.jpg" alt="每100相机日统一口径绝对RAI的Tweedie与Hurdle Gamma两阶段分解" loading="lazy" width="2200" height="1923"><figcaption><b>图 M-5　统一口径绝对 RAI（每 100 相机日）两阶段分解揭示补偿性周转。</b>a 代表体重兽类绝对 RAI 预测轨迹；b–c 兽类（2 kg 期望 RAI +56%/SD，出现率体重交互 β = −0.27，P = 0.021）与鸟类两阶段斜率随体重的连续变化；d 站点分体型汇总 RAI 随人类足迹的变化率（小型种上升掩盖总 RAI 平坦）。</figcaption></figure>
+  <figure><img src="figs/v19_Fig6_two_stage_synthesis.jpg" alt="双阶段动物区系退化三轴解耦与全国0.5度监测优先热点" loading="lazy" width="2200" height="2103"><figcaption><b>图 M-6　双阶段动物区系退化综合与全国 0.5° 监测优先区。</b>a 调查努力边际递减校准分离确认、沉默与努力不足；b 物种沉默缺失率的系统发育混合模型（专性食肉类 +1.07 logit，95% CrI [0.01, 2.15]）；c 149 个完全匹配站点的三轴驱动解耦；d 全国 4,166 个陆地格网中的 417 个前 10% 监测优先热点（标准底图 GS(2024)0650）。</figcaption></figure>
+  <figure><img src="figs/v19_FigS2_balance_and_prior_pool.jpg" alt="数据层级去重稳健性、熵平衡协变量配平Love图与先验池选择偏倚消除" loading="lazy" width="2200" height="2103"><figcaption><b>图 M-S1　数据层级稳健性、熵平衡配平诊断与先验物种池偏倚校正。</b>a–b 跨数据版本与 5 km 空间去重的一致性；c 兽类熵平衡前后选址协变量标准化均值差（max abs. SMD &lt; 0.001）；d 严格独立先验池与结果条件化池的二项出现率交互系数对比。</figcaption></figure>
+  <figure><img src="figs/v19_FigS3_multi_climate_sensitivity.jpg" alt="WorldClim 2.1与CRU TS v4.09四套气候源交叉验证与当代变暖异常" loading="lazy" width="2200" height="1863"><figcaption><b>图 M-S2　跨气候源敏感性检验（WorldClim 2.1 与 CRU TS v4.09）。</b>a 四套温度基线与当代变暖异常设定下人类足迹效应的不变性；b 跨 204 个独立站点的长期年均温与调查当年年均温一致性（r = 0.961，较 1961–1990 升温 +1.02 °C）。</figcaption></figure>
 </section>
 
 <section id="rigor">
