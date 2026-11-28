@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>中国红外相机兽类与鸟类群落研究工作流（合作者讨论版）</title>
+<meta name="description" content="中国红外相机兽类与鸟类群落研究的合作者讨论版：背景、数据、方法与 15 个递进问题。">
+<meta property="og:title" content="中国红外相机兽类与鸟类群落研究工作流">
+<meta property="og:description" content="中国红外相机兽类与鸟类群落研究的合作者讨论版：背景、数据、方法与 15 个递进问题。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* 布局:左侧固定目录 + 右侧阅读栏;九个分析部分按“数据 → 覆盖 → 检出 → 采样完整度 → 群落完整性 → 结构 → 驱动 → 保护 → 优先区”排列 */
+:root {
+  --bg: #fafcfa; --surface: #eef3ef; --surface-2: #e2eae4; --ink: #1b2620; --muted: #56635b; --rule: #cfd9d2;
+  --forest: #1f3d2b; --forest-ink: #ffffff; --moss: #4f7a5a; --amber: #b8690f; --threat: #b23a2b; --link: #2b6a99;
+  --f-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --f-body: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --f-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --step-1: 1.2rem; --step-2: 1.5rem; --step-3: 1.9rem; --step-4: 2.2rem;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1612; --surface: #17211b; --surface-2: #203027; --ink: #e2eae4; --muted: #9aa99f; --rule: #2c3b32;
+  --forest: #8cc4a0; --forest-ink: #0f1612; --moss: #8cc4a0; --amber: #e6a256; --threat: #ec7d6c; --link: #8ab8de; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1612; --surface: #17211b; --surface-2: #203027; --ink: #e2eae4; --muted: #9aa99f; --rule: #2c3b32;
+  --forest: #8cc4a0; --forest-ink: #0f1612; --moss: #8cc4a0; --amber: #e6a256; --threat: #ec7d6c; --link: #8ab8de; color-scheme: dark }
+
+* { box-sizing: border-box; }
+img { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.78; margin: 0; }
+.wrap { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 48px; max-width: 1200px; margin: 0 auto;
+  padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 20px); align-self: start; font-size: 0.86rem; max-height: calc(100vh - 40px); overflow-y: auto; }
+nav.toc p { font-family: var(--f-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 12px 0 6px; }
+nav.toc p:first-child { margin-top: 0; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+nav.toc a { display: block; padding: 3px 10px; border-radius: 6px; color: var(--muted); text-decoration: none; }
+nav.toc a:hover, nav.toc a.on { background: var(--surface); color: var(--forest); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+main { min-width: 0; }
+section { padding-block: 30px; border-top: 1px solid var(--rule); scroll-margin-top: 16px; }
+section:first-of-type { border-top: 0; padding-top: 0; }
+.part { border-top: 2px solid var(--forest); }
+.eyebrow { font-family: var(--f-mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--moss); margin: 0 0 6px; }
+h1, h2, h3 { font-family: var(--f-display); color: var(--forest); text-wrap: balance; line-height: 1.32; margin: 0 0 12px; }
+h1 { font-size: var(--step-4); }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); margin-top: 24px; }
+p { margin: 0 0 12px; max-width: 70ch; }
+a { color: var(--link); text-underline-offset: 2px; }
+.en { font-size: var(--step-1); color: var(--muted); font-style: italic; max-width: 62ch; margin-bottom: 18px; }
+.lede { font-size: 1.06rem; }
+.q { font-weight: 500; color: var(--forest); }
+.thesis { background: var(--forest); color: var(--forest-ink); border-radius: 10px; padding: 18px 22px; margin: 18px 0; max-width: none; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.hero img, figure img { width: 100%; border-radius: 8px; border: 1px solid var(--rule); background: #fff; }
+figure { margin: 16px 0 22px; }
+figcaption { font-size: 0.84rem; color: var(--muted); margin-top: 6px; max-width: 80ch; }
+figcaption b { color: var(--ink); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 18px; }
+.stat b { display: block; font-family: var(--f-mono); font-size: var(--step-2); font-weight: 600; color: var(--forest); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.stat span { font-size: 0.82rem; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0; }
+.card { background: var(--surface); border-radius: 10px; padding: 16px 18px; min-width: 0; }
+.card h4 { font-family: var(--f-body); font-size: 1rem; color: var(--forest); margin: 0 0 6px; display: flex; gap: 10px; align-items: center; }
+.card p { font-size: 0.93rem; margin-bottom: 6px; }
+.tag { font-family: var(--f-mono); font-size: 0.76rem; font-weight: 600; background: var(--forest); color: var(--forest-ink); border-radius: 999px; padding: 1px 9px; flex: none; }
+.findings { display: grid; gap: 10px; margin: 14px 0; padding: 0; list-style: none; max-width: 76ch; }
+.findings li { background: var(--surface); border-radius: 8px; padding: 10px 14px; font-size: 0.95rem; }
+.findings li b { color: var(--forest); }
+.cite { font-size: 0.86em; color: var(--muted); }
+.scroll { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.91rem; min-width: 560px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--rule); }
+th { font-family: var(--f-mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td:first-child { color: var(--forest); font-weight: 500; }
+.diagram { background: var(--surface); border-radius: 10px; padding: 14px; overflow-x: auto; margin: 14px 0; }
+.diagram svg { display: block; width: 100%; min-width: 680px; height: auto; }
+svg .n { fill: var(--bg); stroke: var(--rule); stroke-width: 1.2; }
+svg .nd { fill: var(--forest); }
+svg .na { fill: var(--amber); }
+svg .t { fill: var(--ink); font-family: var(--f-body); font-size: 14px; font-weight: 700; }
+svg .s { fill: var(--muted); font-family: var(--f-body); font-size: 12px; }
+svg .tw { fill: var(--forest-ink); font-family: var(--f-body); font-size: 14px; font-weight: 700; }
+svg .sw { fill: var(--forest-ink); font-family: var(--f-body); font-size: 12px; }
+svg .ln { stroke: var(--moss); stroke-width: 1.6; fill: none; }
+svg .mk-g { fill: var(--moss); }
+.formula { font-family: var(--f-mono); font-size: 1.05rem; background: var(--surface-2); border-radius: 8px; padding: 10px 16px; display: inline-block; margin: 4px 0 12px; }
+ol.steps { padding-left: 1.3em; display: grid; gap: 8px; max-width: 72ch; }
+ul.plain { padding-left: 1.2em; max-width: 72ch; }
+ul.plain li { margin-bottom: 6px; }
+pre.code { background: var(--surface-2); border-radius: 8px; padding: 14px 16px; font-family: var(--f-mono); font-size: 0.82rem; overflow-x: auto; margin: 0; white-space: pre; }
+.codebox { position: relative; margin: 12px 0; }
+.codebox button { position: absolute; top: 8px; right: 8px; font: 600 0.76rem var(--f-mono); background: var(--forest); color: var(--forest-ink); border: 0; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+ol.refs { font-size: 0.85rem; padding-left: 1.5em; display: grid; gap: 6px; }
+ol.refs a { word-break: break-all; }
+.note { font-size: 0.86rem; color: var(--muted); }
+footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 18px; margin-top: 24px; }
+@media (max-width: 900px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 16px 60px; }
+  nav.toc { position: static; overflow-x: auto; max-height: none; }
+  nav.toc p { display: none; }
+  nav.toc ol { display: flex; gap: 6px; white-space: nowrap; padding-bottom: 4px; }
+  nav.toc a { background: var(--surface); }
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: 1.9rem; } h2 { font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: no-preference) { nav.toc a { transition: background 0.15s, color 0.15s; } }
+</style>
+<style>
+/* 合作者版新增样式 / collaborator-edition additions */
+.collab-banner { border: 1px solid currentColor; border-radius: 6px; padding: 10px 14px; margin: 14px 0; font-size: .95em; opacity: .9; }
+h3.stage { margin-top: 2em; }
+.qcard { margin: 12px 0; }
+.qcard h4 { line-height: 1.5; }
+.qlabel { font-size: .8em; letter-spacing: .06em; opacity: .7; margin: 10px 0 2px; }
+.qsteps { margin: 0; padding-left: 1.3em; } .qsteps li { margin: 3px 0; }
+.qdata { margin: 0; font-size: .93em; opacity: .9; }
+.qcross li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="toc" aria-label="目录">
+  <p>研究设计</p>
+  <ol>
+    <li><a href="#top">研究定位</a></li>
+    <li><a href="#background">1 研究背景</a></li>
+    <li><a href="#gaps">2 研究空缺</a></li>
+    <li><a href="#questions">3 科学问题（15 问）</a></li>
+    <li><a href="#framework">4 研究框架</a></li>
+    <li><a href="#methods">5 方法与步骤</a></li>
+  </ol>
+  <p>15 个问题</p>
+  <ol>
+    <li><a href="#q1">Q1</a></li>
+    <li><a href="#q2">Q2</a></li>
+    <li><a href="#q3">Q3</a></li>
+    <li><a href="#q4">Q4</a></li>
+    <li><a href="#q5">Q5</a></li>
+    <li><a href="#q6">Q6</a></li>
+    <li><a href="#q7">Q7</a></li>
+    <li><a href="#q8">Q8</a></li>
+    <li><a href="#q9">Q9</a></li>
+    <li><a href="#q10">Q10</a></li>
+    <li><a href="#q11">Q11</a></li>
+    <li><a href="#q12">Q12</a></li>
+    <li><a href="#q13">Q13</a></li>
+    <li><a href="#q14">Q14</a></li>
+    <li><a href="#q15">Q15</a></li>
+  </ol>
+  <p>其他</p>
+  <ol>
+    <li><a href="#rigor">统计严谨性</a></li>
+    <li><a href="#limits">局限</a></li>
+    <li><a href="#collab">合作方式</a></li>
+    <li><a href="#repro">可复现性</a></li>
+    <li><a href="#refs">参考文献</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="top">
+  <p class="eyebrow">Research workflow · 合作者讨论版 · 2026-11-28</p>
+  <div class="hero">
+    <div>
+      <h1>中国红外相机兽类与鸟类群落研究工作流</h1>
+      <p class="en">Detection, completeness, community structure and protection effectiveness of ground-dwelling mammals and birds from China's camera-trap literature</p>
+      <p class="lede">本研究把中国已发表的红外相机文献整理成一个标准化的证据库，依次探讨：调查投到了哪里，物种需要多少努力才能拍到，已有清查拍全了没有，期望的物种还剩多少，群落由谁主导，以及人类压力和保护地如何影响这些结果。</p>
+    </div>
+    <figure>
+      <img src="figs/map_sites.jpg" alt="185 个物种组成与丰度均完整的群落级站点在中国的分布，按保护状态着色" width="1400" height="1268">
+      <figcaption>相对丰度分析的 185 个群落级站点（v1.8 原文复核数据），按保护状态着色</figcaption>
+    </figure>
+  </div>
+  <p class="collab-banner">本页为合作者讨论版：只保留研究背景、数据、方法与待探讨的问题，分析结果与结论暂不公开。</p>
+  <div class="stats">
+    <div class="stat"><b>931</b><span>篇文献（2004–2026）</span></div>
+    <div class="stat"><b>993</b><span>种（兽 279 · 鸟 706）</span></div>
+    <div class="stat"><b>570</b><span>个可定位站点</span></div>
+    <div class="stat"><b>5,717</b><span>站点 × 期望物种组合</span></div>
+    <div class="stat"><b>185 / 164</b><span>相对丰度完整的兽类 / 鸟类站点</span></div>
+  </div>
+</section>
+
+<section id="background">
+  <p class="eyebrow">1 · Background</p>
+  <h2>研究背景</h2>
+
+  <h3>1.1 兽类的丧失是有选择的</h3>
+  <p>全球陆生脊椎动物正在经历持续的种群衰退与局地消失，大型兽类首当其冲 <span class="cite">(Dirzo et al. 2014)</span>。狩猎显著降低了热带兽类和鸟类的种群密度 <span class="cite">(Benítez-López et al. 2017)</span>，大型兽类的高灭绝风险由内在性状和外在威胁共同驱动 <span class="cite">(Cardillo et al. 2005)</span>，大型食肉动物的衰退尤为普遍 <span class="cite">(Ripple et al. 2014)</span>。即使森林结构完整，大中型动物也可能在功能上消失，即“空林” <span class="cite">(Redford 1992)</span>。因此，衡量一个地区的兽类状况，不能只看物种名录，还要看期望出现的物种还剩多少、群落由谁主导。</p>
+
+  <h3>1.2 红外相机让全国尺度的综合成为可能</h3>
+  <p>红外相机已从单个保护地的调查工具发展为区域和全球监测网络 <span class="cite">(Ahumada et al. 2011; Steenweg et al. 2017)</span>，整合多项研究可以分析群落结构与占据格局 <span class="cite">(Rich et al. 2017)</span>。中国是相机调查增长最快的国家之一，近年已出现几项基于相机数据的全国性综合：</p>
+  <div class="grid">
+    <div class="card"><h4>蒋爱伍团队</h4>
+      <p>汇编 281 篇文献（2012–2022 年）、212 个站点、210 种兽类的相机数据集，发现保护地内的分类、功能和系统发育多样性都更高 <span class="cite">(Liu, Kang &amp; Jiang 2026)</span>；并基于保护地相机数据指出，顶级捕食者的丧失伴随营养级降级 <span class="cite">(Liu et al. 2025)</span>。</p></div>
+    <div class="card"><h4>何杰坤团队</h4>
+      <p>在 85 个保护地（约 24 万 km²）比较历史调查与相机记录，发现食肉动物在保护地内普遍发生分布区收缩 <span class="cite">(He et al. 2026)</span>；并用地栖兽类和鸟类的数据检验丰度中心格局，发现物种性状调节这一格局 <span class="cite">(Zhang et al. 2026)</span>。</p></div>
+    <div class="card"><h4>江建平等的红色名录</h4>
+      <p>蒋志刚、江建平、王跃招等完成的《中国脊椎动物红色名录》系统评估了中国脊椎动物的受威胁等级 <span class="cite">(蒋志刚等 2016; Jiang 2015)</span>。本研究中的“受威胁”（CR、EN、VU）以中国红色名录为准，国内评估普遍严于全球评估。</p></div>
+  </div>
+  <p>此外，基于 199 个保护地的多维暗多样性分析也表明，中国保护地网络中的物种丧失是非随机的 <span class="cite">(Zhu et al. 2026，预印本)</span>。这些研究以保护地或站点为单元，回答了“缺了谁”，但大多没有区分一个物种没有被拍到，是因为它真的不在，还是因为调查努力不足以拍到它。</p>
+
+  <p>鸟类是红外相机的“副产品”，却是许多清查中物种数最多的类群。相机对鸟类的检测随体型、地面活动与行为差异很大：中国森林中相机监测鸟类的检测偏倚，已有研究从功能性状与系统发育角度做过分析 <span class="cite">(He et al. 2027)</span>。因此本研究把兽类与鸟类分开分析，并对鸟类结果中的物种间比较保持谨慎。</p>
+
+  <h3>1.3 “没拍到”有三种可能</h3>
+  <p>暗多样性框架把一个地点“适宜但缺失”的物种作为可度量的量 <span class="cite">(Pärtel et al. 2011)</span>，全球植物研究显示人类足迹显著降低群落完整性 <span class="cite">(Pärtel et al. 2025)</span>。对红外相机而言，一个期望物种没被记录，可能是局地消失，也可能是努力不足，还可能是分布图本身画大了。相机检出率随物种密度、活动和行为差异很大，所需努力可相差几个数量级 <span class="cite">(Kays et al. 2020)</span>；只有单次清查时，区分“占据”与“检出”还需要额外的假设 <span class="cite">(Lele et al. 2012)</span>。不把这三种可能分开，就会把调查不足误读为物种丧失。</p>
+
+  <h3>1.4 常见与稀有</h3>
+  <p>局地丰度高的物种通常分布更广，即多度–占据关系 <span class="cite">(Brown 1984; Gaston et al. 2000)</span>。稀有性可以分解为分布范围、生境特化与局地种群大小 <span class="cite">(Rabinowitz 1981)</span>，分布范围与种群特征都是灭绝风险的重要预测变量 <span class="cite">(Purvis et al. 2000)</span>。相机记录的相对丰度提供了在全国尺度检验这些关系的机会，但相对丰度指数同时混有丰度和可检测性 <span class="cite">(Sollmann et al. 2013)</span>。</p>
+
+  <h3>1.5 保护地与人类压力</h3>
+  <p>人类足迹指数综合了建成区、农田、牧场、人口密度、夜间灯光、道路、铁路和可航行水道等压力 <span class="cite">(Venter et al. 2016)</span>，并已有逐年的全球数据 <span class="cite">(Mu et al. 2022)</span>。全球约三分之一的保护地承受高强度人类压力 <span class="cite">(Jones et al. 2018)</span>，保护地遏制压力的成效差异很大 <span class="cite">(Geldmann et al. 2019)</span>。中国保护地覆盖了大量重点物种，但存在保护空缺 <span class="cite">(Xu et al. 2017)</span>；全球相机综合显示保护地有助于维持兽类多样性 <span class="cite">(Beaudrot et al. 2016; Chen et al. 2022)</span>。评估难点在于保护地选址偏向“高且远”的地点，而人类足迹既可能是混杂变量，也可能是保护起作用的途径。</p>
+</section>
+
+<section id="gaps">
+  <p class="eyebrow">2 · Gaps</p>
+  <h2>研究空缺与本研究的切入点</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>编号</th><th>已有研究的不足</th><th>本研究的切入点</th></tr></thead>
+    <tbody>
+      <tr><td>G1</td><td>文献数据分散，缺少覆盖中英文、经过清洗和标准化的全国证据库；相对丰度指数口径不一</td><td>931 篇文献的标准化数据库；评估文献完整性与 RAI 可复现性</td></tr>
+      <tr><td>G2</td><td>不清楚调查投到了哪里、哪些区域和保护地从未被调查</td><td>网格热点、按期望丰富度标准化的覆盖比、保护地监测覆盖</td></tr>
+      <tr><td>G3</td><td>不同物种需要多少努力才能拍到没有定量标准</td><td>物种特异检出模型（CD90）与检出–努力关系（努力弹性）</td></tr>
+      <tr><td>G4</td><td>“没拍到”没有区分为采样不足与群落缺失</td><td>省级累积与覆盖度、站点占据–检出模型，分别给出采样完整度和群落完整性</td></tr>
+      <tr><td>G5</td><td>缺失是否非随机、缺的是谁，缺少以检出为条件的全国证据</td><td>确认 / 沉默 / 未测三态分类；按营养级、体型、受威胁等级检验</td></tr>
+      <tr><td>G6</td><td>群落相对丰度结构与稀有性维度很少在全国尺度检验</td><td>只用组成与丰度完整的清查；站点内份额规避缩放误差；系统发育回归</td></tr>
+      <tr><td>G7</td><td>保护地评估多为内外二分，混杂选址，少检验能否缓冲人类压力</td><td>总效应与直接效应分开、中介与缓冲检验、空间随机场、物种层分化</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">空缺基于所引文献与项目文献库整理，投稿前须系统检索确认。</p>
+</section>
+
+<section id="questions">
+  <p class="eyebrow">3 · Questions for collaborators</p>
+  <h2>科学问题：15 个递进问题与分析思路</h2>
+  <p>以下问题由浅入深：先认识数据，再描述格局，最后检验驱动因素、保护成效和时间变化，后面的问题以前面的结果为基础。每个问题给出可行的分析思路，以及本研究已有的对应数据与分析模块，方便合作者从任一问题切入。问题均为开放问题，不预设结论。</p>
+  <h3 class="stage">阶段一　认识数据</h3>
+  <div class="card qcard" id="q1"><h4><span class="tag">Q1</span>站点在空间、时间、生境和保护状态上分布如何？存在哪些空缺与代表性偏差？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>绘制站点地图，按省份、地理区、调查年代、海拔带、植被类型、保护状态做频数统计；</li><li>把站点的环境条件（气候、海拔、人类改造）放到全国陆地的环境空间中（如 PCA），找出未被调查覆盖的环境组合；</li><li>比较保护地内外站点的环境与压力分布，判断后续的保护地比较能否成立。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅰ–Ⅱ（<code>14_litdb_analysis</code>、<code>16_coverage</code>）：931 篇文献、570 个可定位站点；已有方法包括网格热点（Getis-Ord Gi*）、按期望丰富度标准化的覆盖比、保护地最近距离。</p></div>
+  <div class="card qcard" id="q2"><h4><span class="tag">Q2</span>文献抽取的数据有多可靠？哪些错误会影响后续分析？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>从文献中抽样，与原文表格逐条核对，计算一致率并对错误分类（数值、物种错配、单位或数量级）；</li><li>区分能被后续标准化消除的错误（如整体缩放）和不能消除的错误（如物种错配）；</li><li>关键分析分别用“全部数据”和“仅核对数据”重复，比较结论是否改变。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅰ+（<code>27_database_v1.8</code>）：两套独立抽取流程加原文裁决；与旧版逐条配对（文献 × 调查单元 × 物种）；旧版、合并版、仅复核版三个数据版本。</p></div>
+  <div class="card qcard" id="q3"><h4><span class="tag">Q3</span>调查努力与指标口径如何影响物种数和丰度？后续分析应如何控制？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>绘制站点层与省级的物种累积、稀释或外推曲线（Hill 数，iNEXT），估计采样覆盖度；</li><li>检验检出随相机日的增长形式（成正比、饱和或幂函数），比较不同的努力函数；</li><li>比较不同 RAI 定义（每 100 或 1,000 相机日、独立性阈值 30 或 60 分钟）能否互相换算，决定用“站点内份额”还是“统一口径 RAI”。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅲ–Ⅳ（<code>15_evidence_db</code>、<code>21_province_completeness</code>、<code>16_coverage</code>）：饱和检出模型 P = ψ(1 − e<sup>−λE</sup>)、物种 CD90、努力弹性 γ、RAI 复算。</p></div>
+  <h3 class="stage">阶段二　描述群落结构</h3>
+  <div class="card qcard" id="q4"><h4><span class="tag">Q4</span>群落由哪些物种主导？优势度与均匀度有怎样的空间格局？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>计算每个站点的秩–多度曲线、Berger–Parker 优势度、Pielou 均匀度和 Hill 数（q = 0、1、2）；</li><li>统计各站点份额排名第一的物种与类群，并按地理区比较；</li><li>用混合模型检验优势度与均匀度随气候、海拔、努力的变化，注意努力对这些指标的影响。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅵ（<code>22_relative_abundance</code>）：物种组成与丰度均完整的群落级清查，兽类 185 个站点、鸟类 164 个站点；以站点内份额 p<sub>ij</sub> = A<sub>ij</sub> / Σ<sub>j</sub> A<sub>ij</sub> 为基本量。</p></div>
+  <div class="card qcard" id="q5"><h4><span class="tag">Q5</span>物种的局地丰度、分布范围与受威胁状态之间有什么关系？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>对每个物种计算占据率（检出站点比例，或经检出校正）、体重校正的平均局地份额、IUCN 分布面积；</li><li>检验多度–占据关系，控制系统发育与体重；</li><li>用系统发育逻辑回归检验受威胁状态与分布面积、局地丰度、占据率的关系，并划分 Rabinowitz 稀有类型。注意：红色名录评估本身部分依据分布与种群，存在部分循环。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅵ：<code>phylolm</code>（Pagel λ）与 <code>phyloglm</code>（1,000 次自助法）；兽类用 MamPhy 树，鸟类用 Jetz et al. 2012 树；受威胁以《中国生物多样性红色名录》CR、EN、VU 为准。</p></div>
+  <h3 class="stage">阶段三　期望物种池与群落完整性</h3>
+  <div class="card qcard" id="q6"><h4><span class="tag">Q6</span>每个站点“应有”哪些物种？不同的期望物种池定义差别有多大？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>构建多种物种池：IUCN 分布图 ∩ 缓冲区（10、25、50 km）、栖息地面积 AOH（IUCN 栖息地与海拔叠加栖息地图）、共现池（Beals）、省级名录池；</li><li>比较各池的物种数、池间重叠（Jaccard），以及池大小的空间格局；</li><li>列出“常被检出却不在池内”（分布图遗漏）和“常在池内却从未检出”（可能误报或已消失）的物种。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>15_evidence_db</code>：IUCN 当代分布（presence 1–3）与历史层（presence 4–5）、Beals 共现池；<code>31_master_manuscript</code>：Jung et al. (2020) 栖息地图 × SRTM 海拔的像元级 AOH（IUCN 海拔与栖息地数据接入中）、GBIF 海拔包络池、按 AOH 面积加权的概率池。兽类完整性数据为 244 个站点 × 97 个池内物种（5,717 个组合）。</p></div>
+  <div class="card qcard" id="q7"><h4><span class="tag">Q7</span>站点物种名录有多完整？未检出是因为采样不足，还是物种确实不在？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>计算朴素完整性（检出物种数 / 池物种数）；</li><li>拟合多物种占据–检出模型，让检出概率随相机日变化（估计努力弹性），把“采样完整度”（在的物种拍到了多少）和“群落完整性”（期望物种还剩多少）分开；</li><li>用后验预测检查、按努力分层的检验和 LOO 比较不同的努力函数。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅲ–Ⅴ（<code>21_province_completeness</code>）：层级贝叶斯单次清查占据–检出模型（Stan），物种层相关随机效应、省份与站点随机效应；证据库的“确认 / 沉默 / 未测”三态分类（物种特异检出阈值）。</p></div>
+  <div class="card qcard" id="q8"><h4><span class="tag">Q8</span>群落完整性的空间差异与哪些因素有关？结论是否依赖物种池的定义？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>响应：分类、威胁加权、功能、系统发育完整性，以及占据模型校正后的完整性；</li><li>预测变量：气候、地形、当代人类改造（gHM）、历史土地利用、保护状态、努力，并报告共线性（VIF）；</li><li>用有序 beta 或 beta 混合模型（省份随机效应），在问题 6 的每种物种池下重复；比较加入与不加入采样完整度时的结果。注意：朴素完整性 = 群落完整性 × 采样完整度，两者之间存在构造关系。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>15_evidence_db</code>、<code>31_master_manuscript</code>（脚本 03、04、12）：历史土地利用取 Anthromes 12K（基于 HYDE 3.2）1700、1800、1900 年的强度均值；gHM 按调查年份就近匹配。</p></div>
+  <h3 class="stage">阶段四　丰度组成与人类压力</h3>
+  <div class="card qcard" id="q9"><h4><span class="tag">Q9</span>人类压力与群落的丰度组成有关吗？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>由站点内份额计算组成指标：大型物种份额（兽类 ≥15 kg，鸟类 ≥1 kg）、受威胁物种份额、加权平均体重、均匀度、优势度；</li><li>压力取调查年份对应的 gHM（5 km 缓冲均值），以人类足迹 HFP 作对照；控制海拔、气候、努力、年份和丰度口径；</li><li>用有序 beta 或高斯混合模型，报告每 SD 压力对应的平均边际效应，做多重比较校正，并用空间随机场检验空间结构。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅶ、<code>31_master_manuscript</code>（脚本 05）：gHM v3（TNC，300 m，1990–2020 每 5 年一期，另有 2022 年版）、HFP（Mu et al. 2022）、到城市通行时间（MAP 2015），均通过 Google Earth Engine 按站点 5 km 缓冲提取。</p></div>
+  <div class="card qcard" id="q10"><h4><span class="tag">Q10</span>如果存在关联，哪一类压力最相关？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>分别以 gHM 分项（农业、建成区、交通、人类可达性）、通行时间、HFP 为压力变量拟合，比较效应与 AIC；</li><li>把分项同时放入模型并报告 VIF，必要时用层级分割分配解释量；</li><li>讨论现有变量能区分哪些机制（生境转化、狩猎可达性），哪些需要补充数据，如 OSM 道路、夜间灯光、人口密度、森林丧失、巡护或猎套记录、人为干扰拍摄率。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>31_master_manuscript</code>（脚本 01、05、10）：gHM 的 8 个分项波段已提取；分项取 log(x + 0.001) 后标准化。</p></div>
+  <div class="card qcard" id="q11"><h4><span class="tag">Q11</span>在物种层面，哪些物种对压力最敏感？是“不再被检出”还是“变得稀少”？与哪些性状有关？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>障碍式模型：第一部分为期望池内物种是否检出（二项），第二部分为检出物种的 log 份额；加入压力 × 体重、压力 × 受威胁交互，以及物种随机斜率；</li><li>在统一口径 RAI 子集上，用 Tweedie 混合模型（未检出记 0）估计不同体型物种的绝对丰度变化，并做 DHARMa 诊断；</li><li>提取物种斜率，用系统发育混合模型对体重、繁殖率、食性、家域、狩猎价值等性状回归。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>22_relative_abundance</code>（脚本 04）、<code>31_master_manuscript</code>（脚本 05、13）：统一口径 RAI（每 100 相机日）站点兽类 140 个、鸟类 108 个；性状来自 COMBINE、EltonTraits、AVONET。</p></div>
+  <h3 class="stage">阶段五　保护地与类群比较</h3>
+  <div class="card qcard" id="q12"><h4><span class="tag">Q12</span>保护地内外的群落组成是否不同？差异有多少通过“降低人类压力”实现？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>分别估计总效应（不控制压力）和直接效应（控制压力），把压力视为中介变量；</li><li>用熵平衡或匹配，使保护地外站点在环境、努力、年份和位置上与保护地内可比，并报告平衡诊断；</li><li>做敏感性分析（严格的保护地定义、空间随机场），同时报告置信区间能排除的效应大小。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">模块 Ⅷ、<code>31_master_manuscript</code>（脚本 09）：保护地内 / 邻近（5 km 内）/ 保护地外站点，兽类 138 / 26 / 21 个，鸟类 121 / 24 / 19 个。</p></div>
+  <div class="card qcard" id="q13"><h4><span class="tag">Q13</span>保护地能否减弱人类压力的影响？保护地的哪些特征重要？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>检验保护 × 压力交互，同时检查压力的非线性，以及保护地内外压力区间的重叠（共同支撑）；</li><li>在保护地内部，分析级别、面积、建立年限、类型与组成的关系；</li><li>如能获得，加入管理强度变量（人员、经费、巡护、社区共管）。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>31_master_manuscript</code>（脚本 07、09、09b）：保护地属性来自保护区名录（级别、面积、建立年份、类型）。</p></div>
+  <div class="card qcard" id="q14"><h4><span class="tag">Q14</span>鸟类与兽类的格局是否一致？差异是否来自检出偏差？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>对鸟类重复问题 4、5、9、11、12，平行比较效应的方向和大小；</li><li>按相机布设方式（沿兽径、巡护路线、水源的定向布设，对比网格或随机布设）分层，检验布设 × 压力交互；</li><li>结合鸟类检出偏差的性状与系统发育信息（He et al. 2027），或只分析检出较稳定的地栖鸡形目。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata"><code>22_relative_abundance</code>（鸟类同一套脚本）、<code>31_master_manuscript</code>（脚本 08）：布设方式按原文方法文本编码；鸟类期望池为观鸟与 eBird 记录网格。</p></div>
+  <h3 class="stage">阶段六　时间维度与监测指标</h3>
+  <div class="card qcard" id="q15"><h4><span class="tag">Q15</span>在被重复调查的保护地中，群落如何随时间变化？能否据此构建监测指标？</h4>
+    <p class="qlabel">分析思路</p><ol class="qsteps"><li>找出同一保护地有多期调查的站点，统一独立性阈值与努力后，比较两期的组成与丰度；</li><li>用一阶差分模型（Δ组成 ~ ΔgHM + 时间间隔 + 方法变化），或用多季占据模型估计局地灭绝率与定殖率；</li><li>构建相机版丰度完整性指标（当前丰度 / 低压力参照丰度，截断于 1），用独立的参照站点定义，并与外部 BII 和问题 8、9 的指标比较。注意：若参照由同一压力模型推算，指标与压力之间会存在构造上的相关。</li></ol>
+    <p class="qlabel">本研究对应的数据与模块</p><p class="qdata">证据库中 113 个具名保护地，其中 50 个有 ≥2 个调查年份、26 个跨度 ≥5 年；gHM 1990–2022 时间序列可计算 ΔgHM；外部 BII 取 Impact Observatory（2017–2020，100 m）；<code>31_master_manuscript</code>（脚本 06）。</p></div>
+  <h3 class="stage">贯穿各阶段的稳健性检查</h3>
+  <ul class="qcross"><li><b>检出偏差</b>：布设方式、相机型号、植被郁闭度；条件允许时使用位点层数据与检出协变量。</li><li><b>空间非独立</b>：残差 Moran's I、空间随机场、逐省剔除。</li><li><b>坐标精度</b>：剔除只定位到保护区中心点的站点后重复分析。</li><li><b>数据版本</b>：全部数据与仅复核数据分别分析。</li><li><b>压力指标与年份匹配</b>：gHM 与 HFP 对照，最新一期与就近一期对照。</li><li><b>预先声明</b>：动手前写下主分析和主要指标，其余标为敏感性或探索性；报告效应量与置信区间，多个响应做多重比较校正。</li></ul>
+</section>
+
+<section id="framework">
+  <p class="eyebrow">4 · Framework</p>
+  <h2>研究框架与技术路线</h2>
+  <p>文献数据库是一切分析的起点；站点证据库在此基础上加入坐标、协变量和期望物种池；覆盖、检出、完整性、结构和保护五组分析依次展开，每组都以前一组为条件。</p>
+  <div class="diagram" role="img" aria-label="研究框架：文献数据库进入站点证据库与覆盖分析，再依次进行检出率、采样完整度与群落完整性、相对丰度结构、驱动与保护成效，最后给出监测优先区">
+    <svg viewBox="0 0 980 360" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-g" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+      <rect class="nd" x="10" y="140" width="170" height="80" rx="10"/><text class="tw" x="24" y="172">Ⅰ 文献数据库</text><text class="sw" x="24" y="196">931 篇 · 993 种</text>
+      <rect class="n" x="220" y="40" width="190" height="74" rx="8"/><text class="t" x="234" y="70">Ⅱ 调查覆盖与空缺</text><text class="s" x="234" y="94">热点 · 覆盖比 · 保护地覆盖</text>
+      <rect class="n" x="220" y="246" width="190" height="74" rx="8"/><text class="t" x="234" y="276">站点证据库</text><text class="s" x="234" y="300">570 站点 · 25 km 期望池</text>
+      <rect class="n" x="450" y="246" width="190" height="74" rx="8"/><text class="t" x="464" y="276">Ⅲ 物种检出率</text><text class="s" x="464" y="300">CD90 · 努力弹性 γ</text>
+      <rect class="n" x="450" y="140" width="190" height="74" rx="8"/><text class="t" x="464" y="170">Ⅳ–Ⅴ 完整度</text><text class="s" x="464" y="194">采样完整度 · 群落完整性</text>
+      <rect class="n" x="450" y="40" width="190" height="74" rx="8"/><text class="t" x="464" y="70">Ⅵ 结构与稀有性</text><text class="s" x="464" y="94">兽 185 · 鸟 164 站点</text>
+      <rect class="n" x="690" y="90" width="170" height="74" rx="8"/><text class="t" x="704" y="120">Ⅶ 驱动因素</text><text class="s" x="704" y="144">气候 · 足迹 · 体型</text>
+      <rect class="n" x="690" y="196" width="170" height="74" rx="8"/><text class="t" x="704" y="226">Ⅷ 保护成效</text><text class="s" x="704" y="250">内外比较 · 缓冲</text>
+      <rect class="na" x="880" y="140" width="90" height="80" rx="10"/><text class="tw" x="894" y="174">Ⅸ 优先</text><text class="sw" x="894" y="198">监测区</text>
+      <path class="ln" d="M180,170 L216,80" marker-end="url(#ag)"/><path class="ln" d="M180,190 L216,280" marker-end="url(#ag)"/>
+      <path class="ln" d="M410,283 L446,283" marker-end="url(#ag)"/><path class="ln" d="M545,246 L545,218" marker-end="url(#ag)"/><path class="ln" d="M545,140 L545,118" marker-end="url(#ag)"/>
+      <path class="ln" d="M640,170 L686,130" marker-end="url(#ag)"/><path class="ln" d="M640,185 L686,228" marker-end="url(#ag)"/><path class="ln" d="M640,77 L686,115" marker-end="url(#ag)"/>
+      <path class="ln" d="M860,127 L876,165" marker-end="url(#ag)"/><path class="ln" d="M860,233 L876,195" marker-end="url(#ag)"/><path class="ln" d="M410,77 L876,150" marker-end="url(#ag)"/>
+    </svg>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>分析</th><th>对应模块</th><th>核心方法</th></tr></thead>
+    <tbody>
+      <tr><td>Ⅰ 数据基础</td><td>14_litdb_analysis</td><td>清洗与分类协调（8 条路线）；负二项增长模型；RAI 复算</td></tr>
+      <tr><td>Ⅱ 调查覆盖</td><td>16_coverage</td><td>捕获–再捕获估计文献完整性；Getis-Ord Gi* 热点；保护地最近距离</td></tr>
+      <tr><td>Ⅲ 物种检出率</td><td>15_evidence_db；21 占据模型</td><td>饱和检出模型 P = ψ(1 − e<sup>−λE</sup>)；层级贝叶斯占据–检出模型</td></tr>
+      <tr><td>Ⅳ 采样完整度</td><td>21_province_completeness；16_coverage</td><td>iNEXT 累积与样本覆盖度；Chao2；站点后验存在概率</td></tr>
+      <tr><td>Ⅴ 群落完整性</td><td>15_evidence_db；21</td><td>确认 / 沉默 / 未测三态；五维完整性；系统发育二项模型</td></tr>
+      <tr><td>Ⅵ 结构与稀有性</td><td>22_relative_abundance</td><td>站点内份额与 Hill 数；系统发育回归</td></tr>
+      <tr><td>Ⅶ–Ⅷ 驱动与保护</td><td>15；21；22</td><td>beta / 二项混合模型；熵平衡；空间随机场；障碍式物种模型</td></tr>
+      <tr><td>Ⅸ 监测优先区</td><td>16_coverage</td><td>期望丰富度 × 调查努力；四分量综合指数与权重敏感性</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="methods">
+  <p class="eyebrow">5 · Methods</p>
+  <h2>方法与分析步骤</h2>
+  <p>本节说明相对丰度部分的数据处理与模型（压力指标现已扩充为 gHM 及其分项、通行时间与历史土地利用，物种池扩充为 AOH 与共现池，见问题 6、8–10）；Ⅱ–Ⅴ 的方法见第 4 节技术路线表与第 3 节各问题。兽类与鸟类用同一套脚本分别运行，只在焦点物种、物种池与少数阈值上不同（表 M1）。</p>
+
+  <h3>5.1 数据来源与核验</h3>
+  <ol class="steps">
+    <li><b>原文复核库 v1.8。</b>以 SQLite 主库只读抽取测量、物种、调查单元、指标定义、文献和地点六张表。只用 A 级最终值（两模型一致、或经原文表格与证据句核实）；统一口径值（每 100 相机工作日）只取 A/B 级可比记录。</li>
+    <li><b>逐条比对。</b>以“文献 × 调查单元 × 物种”为键，与 14 号旧抽取配对，在原文报告尺度上比较。相对差 ≤ 5% 记为一致；10 的整数次幂比值记为缩放；若新值恰为同一单元另一物种的旧值，记为行错位。</li>
+    <li><b>合并规则。</b>v1.8 合格且可定位的站点用复核值（verified 层）。仅当 v1.8 对某文献没有任何 A 级焦点物种丰度时，才保留旧值（legacy 层）。v1.8 已有复核值但不满足纳入标准的旧站点一律剔除。</li>
+    <li><b>新站点定位与协变量。</b>优先解析原文坐标（点或范围中点）；否则按保护区名称匹配保护区面并取面内点，且须与文本省份一致。协变量与 15 号同一规则：保护地归属（面内、5 km 内邻近、文中写明但面未匹配），点与 5 km 缓冲内的海拔、年均温、年降水，按调查中年匹配的人类足迹（5 km 均值）。</li>
+  </ol>
+
+  <h3>5.2 焦点物种、纳入标准与物种池</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>项目</th><th>兽类</th><th>鸟类</th></tr></thead>
+    <tbody>
+      <tr><td>焦点物种</td><td>≥ 1 kg、相机可检出的地栖兽类（与 15、21 号一致）</td><td>地栖（AVONET 地栖或 EltonTraits 地面觅食 ≥ 33%，排除猛禽），且 ≥ 2 篇相机文献有记录</td></tr>
+      <tr><td>纳入标准</td><td>群落级清查；检出的焦点物种全部有丰度；≥ 4 种且食肉目、偶蹄目都出现；RAI 站点 ≥ 500 相机日</td><td>同左，但不要求特定目同时出现</td></tr>
+      <tr><td>站点物种池（零值来源）</td><td>IUCN 当代分布（presence 1–3）与站点 25 km 缓冲相交</td><td>观鸟记录中心与 eBird 记录：站点所在 0.25° 网格及相邻 8 格内合计 ≥ 2 条记录；已检出物种一并计入</td></tr>
+      <tr><td>“大型”阈值 / 特征类群</td><td>15 kg / 食肉目</td><td>1 kg（大型雉类）/ 鸡形目</td></tr>
+      <tr><td>占据率</td><td>21 号占据–检出模型的检出校正 ψ</td><td>池内朴素占据率（(检出 + 0.5) / (池内站点 + 1)）</td></tr>
+      <tr><td>系统发育</td><td>MamPhy MCC 树</td><td>Jetz et al. 2012 Hackett 骨架树</td></tr>
+      <tr><td>受威胁</td><td colspan="2">《中国生物多样性红色名录》CR、EN、VU</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">表 M1　兽类与鸟类分析口径。鸟类的网格池是“当代确有记录”的经验池，比分布图保守，但受观鸟努力影响；因此鸟类的“出现”分析以检出与网格记录为准，不与兽类的 IUCN 池直接比较绝对水平。</p>
+
+  <h3>5.3 站点层指标</h3>
+  <p>同一站点内各物种的 RAI 共用同一定义，因此以站点内份额为基本量，不受文献间 ×100 与 ×1000 等整体缩放误差影响：</p>
+  <div class="formula">p<sub>ij</sub> = A<sub>ij</sub> / Σ<sub>j</sub> A<sub>ij</sub>　　<sup>q</sup>D = (Σ p<sub>ij</sub><sup>q</sup>)<sup>1/(1−q)</sup></div>
+  <p>由份额计算：Hill 数（q = 0、1、2）、Berger–Parker 优势度（最大份额）、Pielou 均匀度（ln <sup>1</sup>D / ln <sup>0</sup>D）、受威胁种份额、大型物种份额，以及按份额加权的平均 log<sub>10</sub> 体重。</p>
+
+  <h3>5.4 稀有性与受威胁</h3>
+  <ol class="steps">
+    <li><b>局地丰度。</b>检出记录的 log 份额拟合交叉随机效应模型 log p<sub>ij</sub> ~ log<sub>10</sub> 体重 + (1 | 物种) + (1 | 站点)，取物种随机效应作为体重校正的局地丰度。检出但 RAI 四舍五入为 0 的记录，取同站点最小正份额的一半，仅用于对数尺度。</li>
+    <li><b>多度–占据。</b>系统发育线性回归（phylolm，Pagel λ）：logit ψ ~ 局地丰度 + 体重；物种须在 ≥ 3 个站点检出且在系统发育树中。</li>
+    <li><b>受威胁。</b>系统发育 logistic 回归（phyloglm，1,000 次 bootstrap）：受威胁 ~ 全国分布面积 + 占据率 + 局地丰度 + 体重，变量均标准化，并以非系统发育 GLM 对照。以三个维度是否低于中位数，划分 Rabinowitz 式稀有类型。</li>
+  </ol>
+
+  <h3>5.5 群落组成：保护地与人类足迹</h3>
+  <ol class="steps">
+    <li><b>主模型。</b>五个站点指标分别拟合：份额类用有序 beta 回归（ordbeta，可直接容纳 0 与 1），平均体重用高斯模型，均含省份随机截距。协变量为海拔、年均温、年降水、log 相机日、调查年份和丰度类型。保护状态分三类：保护地内（含文中写明者）、邻近、保护地外。</li>
+    <li><b>总效应与直接效应。</b>保护地内的人类足迹本身更低，足迹可能是保护起作用的途径，因此分别报告不含足迹（总效应）与含足迹（直接效应）两种设定。效应以响应尺度的平均边际效应表示，五个响应做 Holm 校正。</li>
+    <li><b>稳健性。</b>
+      <ul class="plain">
+        <li>熵平衡：以经纬度代替区域哑变量，估计 ATT；对照过少时不收敛，则不报告。</li>
+        <li>严格保护定义：只用多边形匹配的站点。</li>
+        <li>指数空间随机场：替代省份随机截距，并检验残差 Moran's I。</li>
+        <li>缓冲检验：保护 × 足迹交互。</li>
+        <li>保护地属性：级别、面积与建立年限。</li>
+      </ul></li>
+  </ol>
+
+  <h3>5.6 物种层障碍式模型</h3>
+  <ul class="plain">
+    <li><b>出现部分</b>：期望池内的物种是否被检出，用二项 GLMM。</li>
+    <li><b>丰度部分</b>：已检出物种的 log 份额，用高斯 LMM。</li>
+  </ul>
+  <p>两部分的结构相同：</p>
+  <div class="formula">y<sub>ij</sub> ~ 保护 + 足迹 + 海拔 + 温度 + 体重 + 受威胁 + 足迹 × 体重 + 足迹 × 受威胁 + 保护 × 体重 + 保护 × 受威胁 + (1 | 站点) + (1 + 保护 + 足迹 + 海拔 + 温度 | 物种)</div>
+  <p>跨层交互检验体型和受威胁状态能否解释物种响应的差异。物种斜率另由不含性状交互的模型给出，用于斜率与体重的相关，以免把性状效应代入斜率造成循环论证。诊断用 DHARMa 残差，模拟时把随机效应固定在条件众数（非条件模拟会重抽随机效应，在随机效应方差大时误报离散）；敏感性分析包括学生 t 误差、只用 RAI 站点、只用 30 分钟阈值、严格保护定义，以及负二项伪计数（仅作方向对照）。</p>
+
+  <h3>5.7 统一口径的绝对相对丰度（兽类）</h3>
+  <p>只用 v1.8 每 100 相机工作日的 A/B 级可比值，站点须全部检出种都有统一口径值。分两个层次：</p>
+  <ul class="plain">
+    <li><b>物种层</b>：期望池内物种拟合 Tweedie GLMM（log 链接，未检出记 0），固定效应同上，另加 log 相机日与独立性阈值，含站点与物种随机效应。由足迹 × 体重交互得到不同体重下的足迹效应（每 SD 的 % 变化）。</li>
+    <li><b>站点层</b>：按体型分组汇总 RAI，拟合高斯 LMM。</li>
+  </ul>
+  <p>对照模型是只用检出记录的对数正态模型。</p>
+
+  <h3>5.8 剪影与图件规范</h3>
+  <p>物种剪影来自 PhyloPic（CC0 / 公共领域标记），只显示种、同物异名、属、同属，或经审定的同族、同科形态相近代用：如岩羚代斑羚与鬣羚，大角羊代岩羊，狍代麂类与毛冠鹿，原麝代獐，环颈雉代白鹇与锦鸡；鸟类雀形目可用同科剪影。代用清单、来源、许可与理由见剪影清单；目级与形态不符的图标不显示。图件宽 183 mm，Helvetica 5.5–8 pt；地图使用标准地图 GS(2024)0650。</p>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="rigor">
+  <p class="eyebrow">Rigor</p>
+  <h2>统计严谨性</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>方面</th><th>做法</th></tr></thead>
+    <tbody>
+      <tr><td>缺失的解释</td><td>以物种特异检出标准区分确认、沉默与未测；残存低密度种群压力测试（检出率降为 1/10）</td></tr>
+      <tr><td>可比性</td><td>RAI 统一单位并复算；相对丰度用站点内份额；跨物种比较用体重校正</td></tr>
+      <tr><td>非独立性</td><td>区域、省份、1° 网格随机截距；站点与物种随机效应；系统发育回归</td></tr>
+      <tr><td>混杂与中介</td><td>海拔、气候、努力、年份、文献语言；熵平衡；保护效应的总效应与直接效应分开</td></tr>
+      <tr><td>空间自相关</td><td>残差 Moran's I；网格随机截距或指数空间随机场</td></tr>
+      <tr><td>模型选择与诊断</td><td>LOO 逐级比较；R-hat、ESS、发散；DHARMa 残差；后验预测检验</td></tr>
+      <tr><td>多重比较</td><td>多个响应的 Holm 校正（证据库的探索性分析另附 Holm 调整值）</td></tr>
+      <tr><td>敏感性</td><td>期望池（10 / 25 / 50 km、仅 Extant、Beals 共现池）；检出阈值 0.80–0.95；物种池口径；RAI 来源与阈值；严格保护定义</td></tr>
+      <tr><td>循环论证</td><td>物种斜率与体重的相关只用不含性状的模型；受威胁与稀有性的关联注明部分循环</td></tr>
+      <tr><td>数据核验</td><td>v1.8 原文复核值与旧值逐条比对；旧版、合并、仅复核三个数据版本重跑同一套模型并对照</td></tr>
+      <tr><td>核查（2026-11-28）</td><td>出现部分的物种池独立于检出结果；份额类改用有序 beta；DHARMa 条件模拟诊断；不可估计的边际效应记为缺失；全流程脚本逐个检查退出码（详见 AUDIT_R3）</td></tr>
+      <tr><td>检验功效</td><td>报告置信区间宽度，不把“无显著差异”写成“无效应”</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="limits">
+  <p class="eyebrow">Limits</p>
+  <h2>数据与方法的已知局限</h2>
+  <ul class="findings">
+    <li><b>文献不是随机样本。</b>英文文献约占四成，中文期刊尚需补检；调查集中在山地与保护地。</li>
+    <li><b>分布图误差。</b>IUCN 分布图粒度粗，期望物种池可能包含物种实际不出现的区域（问题 6）。</li>
+    <li><b>检出模型的假设。</b>单次清查中，占据与检出的区分依赖努力梯度和函数形式。</li>
+    <li><b>RAI 口径。</b>站点内份额能消除整体缩放差异，不能消除物种间可检测性差异；绝对 RAI 依赖统一口径层。</li>
+    <li><b>复核覆盖。</b>185 个兽类站点中 83 个仍使用未经原文复核的旧值。</li>
+    <li><b>保护地对照。</b>相对丰度分析中保护地外站点较少（兽类 21 个、鸟类 19 个）。</li>
+    <li><b>时空精度。</b>压力为 5 km 缓冲均值并按年份就近匹配；部分坐标为研究区中点或保护区面内点；截面数据不能直接推断时间趋势。</li>
+  </ul>
+</section>
+
+<section id="collab">
+  <p class="eyebrow">Collaboration</p>
+  <h2>合作方式与数据需求</h2>
+  <p>欢迎合作者从任一问题切入。以下数据能显著提升相应问题的分析质量：</p>
+  <ul class="findings">
+    <li><b>位点层原始数据</b>（问题 3、14、15）：每台相机的坐标、布设类型（兽径或非兽径）、工作日与各物种独立探测数。</li>
+    <li><b>同一保护地的多期调查</b>（问题 13、15）。</li>
+    <li><b>保护地外的对照调查</b>（问题 12、13），尤其是人类改造程度较高的区域。</li>
+    <li><b>保护地管理与巡护或执法数据</b>（问题 10、13）：猎套、违法案件、巡护强度、管护投入。</li>
+    <li><b>历史分布资料</b>（问题 6、8）：地方志、标本、早期区系调查。</li>
+    <li><b>鸟类检出偏差的研究经验</b>（问题 14）。</li>
+  </ul>
+  <p class="note">本页为合作者讨论版：分析结果与结论暂不公开。请勿转发或引用页面内容。</p>
+</section>
+<section id="repro">
+  <p class="eyebrow">Reproducibility</p>
+  <h2>可复现性</h2>
+  <div class="codebox">
+    <button type="button" id="copy-run">复制</button>
+    <pre class="code" id="run-order"># Ⅰ 文献数据库
+Rscript 14_litdb_analysis/scripts/01_clean_bibliographic.R   # 至 06_temporal_dynamics.R
+# Ⅲ、Ⅴ 站点证据库(检出、证据状态、完整性)
+Rscript 15_evidence_db/scripts/06_site_covariates.R          # 至 15_threshold_sensitivity.R
+# Ⅱ、Ⅸ 覆盖与优先区
+Rscript 16_coverage/scripts/03_spatial_coverage.R            # 至 11_composite_priority.R
+# Ⅳ、Ⅴ 省级与站点完整度(占据模型 occ_effort.stan)
+Rscript 21_province_completeness/scripts/01_build_province_pool.R   # 至 11_chao2_province.R
+# Ⅵ–Ⅷ 相对丰度、驱动与保护
+Rscript 22_relative_abundance/scripts/01_build_rai.R         # 至 05d_figA4.R
+# Ⅰ+ v1.8 原文复核数据库整合与绝对 RAI
+python3 -I 27_database_v1.8/scripts/01_extract_v18.py raw/camera_trap_v1.0.db data
+Rscript 27_database_v1.8/scripts/02_qc_compare.R             # 至 05_merge_v18.R
+RA22_VER=v18 Rscript 22_relative_abundance/scripts/02_structure_rarity.R   # 至 05d_figA4.R
+Rscript 27_database_v1.8/scripts/06_absolute_rai.R           # 至 08_figures.R
+# 鸟类(与兽类分开)
+RA22_TAXON=bird Rscript 27_database_v1.8/scripts/09_build_birds_v18.R   # 04(定位)、10_merge_birds_v18.R
+RA22_TAXON=bird RA22_VER=v18 Rscript 22_relative_abundance/scripts/02_structure_rarity.R   # 至 05d
+Rscript 27_database_v1.8/scripts/11_fig_taxon_compare.R      # 兽鸟对照</pre>
+  </div>
+  <p>环境：R 4.5.1；glmmTMB 1.1.14、lme4 1.1.37、brms 2.23.0、cmdstanr 0.8.0、marginaleffects 0.32.0、DHARMa 0.4.7、phylolm 2.6.5、iNEXT、spdep 1.4.1、sf 1.0.23。所有地图使用标准地图 GS(2024)0650。分析代码与数据未在本页公开；逐站点物种组成、站点坐标与 IUCN 派生的期望池不对外分发。</p>
+</section>
+
+
+
+<section id="refs">
+  <p class="eyebrow">References</p>
+  <h2>参考文献</h2>
+  <p class="note">DOI 经 Crossref 核实（2026-10-19；He et al. 2027 于 2026-11-27 补核）；Rabinowitz 1981 为书章，Zhu et al. 2026 为预印本。</p>
+  <ol class="refs">
+    <li>Ahumada JA, et al. (2011) Community structure and diversity of tropical forest mammals: data from a global camera trap network. Phil Trans R Soc B 366:2703–2711. <a href="https://doi.org/10.1098/rstb.2011.0115">doi:10.1098/rstb.2011.0115</a></li>
+    <li>Beaudrot L, et al. (2016) Standardized assessment of biodiversity trends in tropical forest protected areas: the end is not in sight. PLoS Biol 14:e1002357. <a href="https://doi.org/10.1371/journal.pbio.1002357">doi:10.1371/journal.pbio.1002357</a></li>
+    <li>Benítez-López A, et al. (2017) The impact of hunting on tropical mammal and bird populations. Science 356:180–183. <a href="https://doi.org/10.1126/science.aaj1891">doi:10.1126/science.aaj1891</a></li>
+    <li>Brown JH (1984) On the relationship between abundance and distribution of species. Am Nat 124:255–279. <a href="https://doi.org/10.1086/284267">doi:10.1086/284267</a></li>
+    <li>Cardillo M, et al. (2005) Multiple causes of high extinction risk in large mammal species. Science 309:1239–1241. <a href="https://doi.org/10.1126/science.1116030">doi:10.1126/science.1116030</a></li>
+    <li>Chen C, et al. (2022) Global camera trap synthesis highlights the importance of protected areas in maintaining mammal diversity. Conserv Lett 15:e12865. <a href="https://doi.org/10.1111/conl.12865">doi:10.1111/conl.12865</a></li>
+    <li>Dirzo R, et al. (2014) Defaunation in the Anthropocene. Science 345:401–406. <a href="https://doi.org/10.1126/science.1251817">doi:10.1126/science.1251817</a></li>
+    <li>Gaston KJ, et al. (2000) Abundance–occupancy relationships. J Appl Ecol 37:39–59. <a href="https://doi.org/10.1046/j.1365-2664.2000.00485.x">doi:10.1046/j.1365-2664.2000.00485.x</a></li>
+    <li>Geldmann J, et al. (2019) A global-level assessment of the effectiveness of protected areas at resisting anthropogenic pressures. PNAS 116:23209–23215. <a href="https://doi.org/10.1073/pnas.1908221116">doi:10.1073/pnas.1908221116</a></li>
+    <li>He J, Zhang L, Yu J, Wang F, Xiao Z, Liu J (2026) Widespread range contraction of carnivores in protected areas of China. Nat Sustain 9:1188–1197. <a href="https://doi.org/10.1038/s41893-026-01855-2">doi:10.1038/s41893-026-01855-2</a></li>
+    <li>He M, Zhou Y, Zhang H, Hu J, Yao N, Su H (2027) Detection bias in monitoring birds by camera trapping in Chinese forests: an integrated analysis of functional traits and phylogeny. Avian Res 18:100431. <a href="https://doi.org/10.1016/j.avrs.2026.100431">doi:10.1016/j.avrs.2026.100431</a></li>
+    <li>Jiang Z (2015) China renews its vertebrate Red List. Oryx 49:14–15. <a href="https://doi.org/10.1017/s0030605314000933">doi:10.1017/s0030605314000933</a></li>
+    <li>Jones KR, et al. (2018) One-third of global protected land is under intense human pressure. Science 360:788–791. <a href="https://doi.org/10.1126/science.aap9565">doi:10.1126/science.aap9565</a></li>
+    <li>Kays R, et al. (2020) An empirical evaluation of camera trap study design: how many, how long and when? Methods Ecol Evol 11:700–713. <a href="https://doi.org/10.1111/2041-210X.13370">doi:10.1111/2041-210X.13370</a></li>
+    <li>Lele SR, Moreno M, Bayne E (2012) Dealing with detection error in site occupancy surveys: what can we do with a single survey? J Plant Ecol 5:22–31. <a href="https://doi.org/10.1093/jpe/rtr042">doi:10.1093/jpe/rtr042</a></li>
+    <li>Liu J, Kang Y, Jensen AJ, Kays R, Jiang A (2025) Apex predator loss drives trophic downgrading in China's protected areas. Curr Biol 35:2872–2880. <a href="https://doi.org/10.1016/j.cub.2025.05.016">doi:10.1016/j.cub.2025.05.016</a></li>
+    <li>Liu J, Kang Y, Jiang A (2026) Camera trap-based spatial patterns and drivers of mammal taxonomic, functional, and phylogenetic diversity in Mainland China. Biodivers Conserv 35:33. <a href="https://doi.org/10.1007/s10531-025-03248-x">doi:10.1007/s10531-025-03248-x</a></li>
+    <li>Mu H, et al. (2022) A global record of annual terrestrial Human Footprint dataset from 2000 to 2018. Sci Data 9:176. <a href="https://doi.org/10.1038/s41597-022-01284-8">doi:10.1038/s41597-022-01284-8</a></li>
+    <li>Pärtel M, Szava-Kovats R, Zobel M (2011) Dark diversity: shedding light on absent species. Trends Ecol Evol 26:124–128. <a href="https://doi.org/10.1016/j.tree.2010.12.004">doi:10.1016/j.tree.2010.12.004</a></li>
+    <li>Pärtel M, et al. (2025) Global impoverishment of natural vegetation revealed by dark diversity. Nature 641:917–924. <a href="https://doi.org/10.1038/s41586-025-08814-5">doi:10.1038/s41586-025-08814-5</a></li>
+    <li>Purvis A, et al. (2000) Predicting extinction risk in declining species. Proc R Soc B 267:1947–1952. <a href="https://doi.org/10.1098/rspb.2000.1234">doi:10.1098/rspb.2000.1234</a></li>
+    <li>Rabinowitz D (1981) Seven forms of rarity. In: Synge H (ed) The Biological Aspects of Rare Plant Conservation. Wiley, Chichester, pp 205–217.</li>
+    <li>Redford KH (1992) The empty forest. BioScience 42:412–422. <a href="https://doi.org/10.2307/1311860">doi:10.2307/1311860</a></li>
+    <li>Rich LN, et al. (2017) Assessing global patterns in mammalian carnivore occupancy and richness by integrating local camera trap surveys. Global Ecol Biogeogr 26:918–929. <a href="https://doi.org/10.1111/geb.12600">doi:10.1111/geb.12600</a></li>
+    <li>Ripple WJ, et al. (2014) Status and ecological effects of the world's largest carnivores. Science 343:1241484. <a href="https://doi.org/10.1126/science.1241484">doi:10.1126/science.1241484</a></li>
+    <li>Sollmann R, et al. (2013) Risky business or simple solution – relative abundance indices from camera-trapping. Biol Conserv 159:405–412. <a href="https://doi.org/10.1016/j.biocon.2012.12.025">doi:10.1016/j.biocon.2012.12.025</a></li>
+    <li>Steenweg R, et al. (2017) Scaling-up camera traps: monitoring the planet's biodiversity with networks of remote sensors. Front Ecol Environ 15:26–34. <a href="https://doi.org/10.1002/fee.1448">doi:10.1002/fee.1448</a></li>
+    <li>Venter O, et al. (2016) Sixteen years of change in the global terrestrial human footprint and implications for biodiversity conservation. Nat Commun 7:12558. <a href="https://doi.org/10.1038/ncomms12558">doi:10.1038/ncomms12558</a></li>
+    <li>Xu W, et al. (2017) Strengthening protected areas for biodiversity and ecosystem services in China. PNAS 114:1601–1606. <a href="https://doi.org/10.1073/pnas.1620503114">doi:10.1073/pnas.1620503114</a></li>
+    <li>Zhang L, Zhang B, Zhou M, Duan H, Xie Z, Huo X, Yu J, He J (2026) Species traits mediate the abundant-center patterns in ground-dwelling mammal and bird species in China. Ecography 2026:e08491. <a href="https://doi.org/10.1002/ecog.08491">doi:10.1002/ecog.08491</a></li>
+    <li>Zhu C, et al. (2026) Non-random defaunation across China's protected area network revealed by multidimensional dark diversity. Preprint, Research Square. <a href="https://doi.org/10.21203/rs.3.rs-10531544/v1">doi:10.21203/rs.3.rs-10531544/v1</a></li>
+    <li>蒋志刚, 江建平, 王跃招, 等（2016）中国脊椎动物红色名录. 生物多样性 24:500–551. <a href="https://doi.org/10.17520/biods.2016076">doi:10.17520/biods.2016076</a></li>
+    <li>Ding C, Ding J, Qiao H, Jiang Z, Wang Z (2025) Taxonomic and spatiotemporal patterns and ecological correlates of new mammal distribution records in China. Global Ecol Biogeogr 34:e70165. <a href="https://doi.org/10.1111/geb.70165">doi:10.1111/geb.70165</a></li>
+    <li>Gelman A, Stern H (2006) The difference between "significant" and "not significant" is not itself statistically significant. Am Stat 60:328–331. <a href="https://doi.org/10.1198/000313006X152649">doi:10.1198/000313006X152649</a></li>
+    <li>Hainmueller J (2012) Entropy balancing for causal effects: a multivariate reweighting method to produce balanced samples in observational studies. Polit Anal 20:25–46. <a href="https://doi.org/10.1093/pan/mpr025">doi:10.1093/pan/mpr025</a></li>
+    <li>Harris I, Osborn TJ, Jones P, Lister D (2020) Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset. Sci Data 7:109. <a href="https://doi.org/10.1038/s41597-020-0453-3">doi:10.1038/s41597-020-0453-3</a></li>
+    <li>Kubinec R (2023) Ordered beta regression: a parsimonious, well-fitting model for continuous data with lower and upper bounds. Polit Anal 31:519–536. <a href="https://doi.org/10.1017/pan.2022.20">doi:10.1017/pan.2022.20</a></li>
+    <li>Lakens D (2017) Equivalence tests: a practical primer for t tests, correlations, and meta-analyses. Soc Psychol Personal Sci 8:355–362. <a href="https://doi.org/10.1177/1948550617697177">doi:10.1177/1948550617697177</a></li>
+  </ol>
+  <footer>© 2026 Chenchen Ding · 本页为尚未发表研究的工作流，引用或转载前请先与作者联系。</footer>
+</section>
+</main>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-run'), pre = document.getElementById('run-order');
+  btn.addEventListener('click', function () {
+    var done = function () { btn.textContent = '已复制'; setTimeout(function () { btn.textContent = '复制'; }, 1600); };
+    var fallback = function () { var r = document.createRange(); r.selectNodeContents(pre); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = '已选中，按 ⌘C'; };
+    try { navigator.clipboard.writeText(pre.textContent).then(done, fallback); } catch (e) { fallback(); }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
+    });
+  }, { rootMargin: '-15% 0px -75% 0px' });
+  document.querySelectorAll('main section').forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
